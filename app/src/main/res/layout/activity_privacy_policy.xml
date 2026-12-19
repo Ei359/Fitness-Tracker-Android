@@ -1,0 +1,739 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    android:background="@color/background"
+
+    android:orientation="vertical">
+
+
+    <!-- ================================================= -->
+    <!-- TOOLBAR -->
+    <!-- ================================================= -->
+
+    <com.google.android.material.appbar.MaterialToolbar
+
+        android:id="@+id/privacyToolbar"
+
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+
+        android:background="@color/card_background"
+
+        android:elevation="4dp"
+
+        app:navigationIcon="@drawable/ic_arrow_back"
+
+        app:navigationIconTint="@color/text_primary"
+
+        app:title="Privacy Policy"
+
+        app:titleTextColor="@color/text_primary" />
+
+
+    <!-- ================================================= -->
+    <!-- SCROLLABLE CONTENT -->
+    <!-- ================================================= -->
+
+    <ScrollView
+
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+
+        android:layout_weight="1"
+
+        android:clipToPadding="false"
+
+        android:fillViewport="true"
+
+        android:overScrollMode="never"
+
+        android:scrollbars="none">
+
+
+        <LinearLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:orientation="vertical"
+
+            android:paddingStart="16dp"
+            android:paddingTop="18dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="40dp">
+
+
+            <!-- ================================================= -->
+            <!-- HEADER -->
+            <!-- ================================================= -->
+
+            <TextView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:text="Your Privacy Matters"
+
+                android:textColor="@color/text_primary"
+
+                android:textSize="26sp"
+
+                android:textStyle="bold" />
+
+
+            <TextView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:layout_marginTop="6dp"
+
+                android:text="Learn how FitLife Coach uses and protects information required for fitness tracking features."
+
+                android:textColor="@color/text_secondary_dark"
+
+                android:textSize="14sp"
+
+                android:lineSpacingExtra="3dp" />
+
+
+            <!-- ================================================= -->
+            <!-- PRIVACY SUMMARY -->
+            <!-- ================================================= -->
+
+            <com.google.android.material.card.MaterialCardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:layout_marginTop="20dp"
+
+                app:cardBackgroundColor="@color/surface_soft"
+
+                app:cardCornerRadius="20dp"
+
+                app:cardElevation="0dp"
+
+                app:strokeColor="@color/streak_badge_border"
+
+                app:strokeWidth="1dp">
+
+
+                <LinearLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+
+                    android:orientation="vertical"
+
+                    android:padding="18dp">
+
+
+                    <TextView
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:text="Privacy Summary"
+
+                        android:textColor="@color/primary_dark"
+
+                        android:textSize="17sp"
+
+                        android:textStyle="bold" />
+
+
+                    <TextView
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginTop="8dp"
+
+                        android:text="FitLife Coach is designed to use only the information needed to provide fitness tracking, progress monitoring and related features."
+
+                        android:textColor="@color/text_secondary_dark"
+
+                        android:textSize="14sp"
+
+                        android:lineSpacingExtra="3dp" />
+
+
+                    <TextView
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginTop="10dp"
+
+                        android:text="You remain in control of Android permissions and application preferences."
+
+                        android:textColor="@color/text_secondary_dark"
+
+                        android:textSize="13sp"
+
+                        android:lineSpacingExtra="2dp" />
+
+
+                </LinearLayout>
+
+
+            </com.google.android.material.card.MaterialCardView>
+
+
+            <!-- ================================================= -->
+            <!-- INFORMATION WE USE -->
+            <!-- ================================================= -->
+
+            <com.google.android.material.card.MaterialCardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:layout_marginTop="14dp"
+
+                app:cardBackgroundColor="@color/card_background"
+
+                app:cardCornerRadius="18dp"
+
+                app:cardElevation="3dp"
+
+                app:strokeColor="@color/divider"
+
+                app:strokeWidth="1dp">
+
+
+                <LinearLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+
+                    android:orientation="vertical"
+
+                    android:padding="18dp">
+
+
+                    <TextView
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:text="1. Information We Use"
+
+                        android:textColor="@color/text_primary"
+
+                        android:textSize="18sp"
+
+                        android:textStyle="bold" />
+
+
+                    <TextView
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginTop="9dp"
+
+                        android:text="FitLife Coach may process the information you provide when using the application, including:"
+
+                        android:textColor="@color/text_secondary_dark"
+
+                        android:textSize="14sp"
+
+                        android:lineSpacingExtra="3dp" />
+
+
+                    <TextView
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginTop="10dp"
+
+                        android:text="• Account information&#10;• Workout records&#10;• Weight entries&#10;• Step counts&#10;• Meal information&#10;• Fitness goals&#10;• Reminder preferences&#10;• Outdoor activity information"
+
+                        android:textColor="@color/text_secondary_dark"
+
+                        android:textSize="14sp"
+
+                        android:lineSpacingExtra="5dp" />
+
+
+                </LinearLayout>
+
+
+            </com.google.android.material.card.MaterialCardView>
+
+
+            <!-- ================================================= -->
+            <!-- WHY DATA IS USED -->
+            <!-- ================================================= -->
+
+            <com.google.android.material.card.MaterialCardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:layout_marginTop="14dp"
+
+                app:cardBackgroundColor="@color/card_background"
+
+                app:cardCornerRadius="18dp"
+
+                app:cardElevation="3dp"
+
+                app:strokeColor="@color/divider"
+
+                app:strokeWidth="1dp">
+
+
+                <LinearLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+
+                    android:orientation="vertical"
+
+                    android:padding="18dp">
+
+
+                    <TextView
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:text="2. Why Information Is Used"
+
+                        android:textColor="@color/text_primary"
+
+                        android:textSize="18sp"
+
+                        android:textStyle="bold" />
+
+
+                    <TextView
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginTop="9dp"
+
+                        android:text="Information is used to provide and improve the main functions of the application."
+
+                        android:textColor="@color/text_secondary_dark"
+
+                        android:textSize="14sp"
+
+                        android:lineSpacingExtra="3dp" />
+
+
+                    <TextView
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginTop="10dp"
+
+                        android:text="This includes workout tracking, activity history, progress monitoring, calorie estimates, meal logging, reminders and personalised fitness goals."
+
+                        android:textColor="@color/text_secondary_dark"
+
+                        android:textSize="14sp"
+
+                        android:lineSpacingExtra="3dp" />
+
+
+                </LinearLayout>
+
+
+            </com.google.android.material.card.MaterialCardView>
+
+
+            <!-- ================================================= -->
+            <!-- STORAGE -->
+            <!-- ================================================= -->
+
+            <com.google.android.material.card.MaterialCardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:layout_marginTop="14dp"
+
+                app:cardBackgroundColor="@color/card_background"
+
+                app:cardCornerRadius="18dp"
+
+                app:cardElevation="3dp"
+
+                app:strokeColor="@color/divider"
+
+                app:strokeWidth="1dp">
+
+
+                <LinearLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+
+                    android:orientation="vertical"
+
+                    android:padding="18dp">
+
+
+                    <TextView
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:text="3. Data Storage"
+
+                        android:textColor="@color/text_primary"
+
+                        android:textSize="18sp"
+
+                        android:textStyle="bold" />
+
+
+                    <TextView
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginTop="9dp"
+
+                        android:text="Some application preferences are stored locally on your device."
+
+                        android:textColor="@color/text_secondary_dark"
+
+                        android:textSize="14sp"
+
+                        android:lineSpacingExtra="3dp" />
+
+
+                    <TextView
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginTop="9dp"
+
+                        android:text="Account and fitness information can also be transferred through the FitLife Coach PHP web service and stored in the configured MySQL database."
+
+                        android:textColor="@color/text_secondary_dark"
+
+                        android:textSize="14sp"
+
+                        android:lineSpacingExtra="3dp" />
+
+
+                </LinearLayout>
+
+
+            </com.google.android.material.card.MaterialCardView>
+
+
+            <!-- ================================================= -->
+            <!-- LOCATION -->
+            <!-- ================================================= -->
+
+            <com.google.android.material.card.MaterialCardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:layout_marginTop="14dp"
+
+                app:cardBackgroundColor="@color/card_background"
+
+                app:cardCornerRadius="18dp"
+
+                app:cardElevation="3dp"
+
+                app:strokeColor="@color/divider"
+
+                app:strokeWidth="1dp">
+
+
+                <LinearLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+
+                    android:orientation="vertical"
+
+                    android:padding="18dp">
+
+
+                    <TextView
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:text="4. Location Permission"
+
+                        android:textColor="@color/text_primary"
+
+                        android:textSize="18sp"
+
+                        android:textStyle="bold" />
+
+
+                    <TextView
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginTop="9dp"
+
+                        android:text="Location access is used for outdoor activity features such as walking, running and cycling tracking."
+
+                        android:textColor="@color/text_secondary_dark"
+
+                        android:textSize="14sp"
+
+                        android:lineSpacingExtra="3dp" />
+
+
+                    <TextView
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginTop="9dp"
+
+                        android:text="You can allow or deny location permission and manage it later through Android Settings."
+
+                        android:textColor="@color/text_secondary_dark"
+
+                        android:textSize="14sp"
+
+                        android:lineSpacingExtra="3dp" />
+
+
+                </LinearLayout>
+
+
+            </com.google.android.material.card.MaterialCardView>
+
+
+            <!-- ================================================= -->
+            <!-- USER CONTROL -->
+            <!-- ================================================= -->
+
+            <com.google.android.material.card.MaterialCardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:layout_marginTop="14dp"
+
+                app:cardBackgroundColor="@color/card_background"
+
+                app:cardCornerRadius="18dp"
+
+                app:cardElevation="3dp"
+
+                app:strokeColor="@color/divider"
+
+                app:strokeWidth="1dp">
+
+
+                <LinearLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+
+                    android:orientation="vertical"
+
+                    android:padding="18dp">
+
+
+                    <TextView
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:text="5. Your Controls"
+
+                        android:textColor="@color/text_primary"
+
+                        android:textSize="18sp"
+
+                        android:textStyle="bold" />
+
+
+                    <TextView
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginTop="9dp"
+
+                        android:text="You can manage important application preferences directly from the Settings page."
+
+                        android:textColor="@color/text_secondary_dark"
+
+                        android:textSize="14sp"
+
+                        android:lineSpacingExtra="3dp" />
+
+
+                    <TextView
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginTop="10dp"
+
+                        android:text="• Change your fitness goal&#10;• Enable or disable reminders&#10;• Change appearance settings&#10;• Open Android app permissions&#10;• Review this privacy information"
+
+                        android:textColor="@color/text_secondary_dark"
+
+                        android:textSize="14sp"
+
+                        android:lineSpacingExtra="5dp" />
+
+
+                </LinearLayout>
+
+
+            </com.google.android.material.card.MaterialCardView>
+
+
+            <!-- ================================================= -->
+            <!-- SECURITY NOTE -->
+            <!-- ================================================= -->
+
+            <com.google.android.material.card.MaterialCardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:layout_marginTop="14dp"
+
+                app:cardBackgroundColor="@color/surface_elevated"
+
+                app:cardCornerRadius="18dp"
+
+                app:cardElevation="0dp"
+
+                app:strokeColor="@color/divider"
+
+                app:strokeWidth="1dp">
+
+
+                <LinearLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+
+                    android:orientation="vertical"
+
+                    android:padding="18dp">
+
+
+                    <TextView
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:text="Security"
+
+                        android:textColor="@color/text_primary"
+
+                        android:textSize="17sp"
+
+                        android:textStyle="bold" />
+
+
+                    <TextView
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginTop="8dp"
+
+                        android:text="FitLife Coach should protect account and fitness information through appropriate application, server and database security practices."
+
+                        android:textColor="@color/text_secondary_dark"
+
+                        android:textSize="13sp"
+
+                        android:lineSpacingExtra="3dp" />
+
+
+                </LinearLayout>
+
+
+            </com.google.android.material.card.MaterialCardView>
+
+
+            <!-- ================================================= -->
+            <!-- FOOTER -->
+            <!-- ================================================= -->
+
+            <TextView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:layout_marginTop="28dp"
+
+                android:gravity="center"
+
+                android:text="FitLife Coach"
+
+                android:textColor="@color/text_primary"
+
+                android:textSize="14sp"
+
+                android:textStyle="bold" />
+
+
+            <TextView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:layout_marginTop="4dp"
+
+                android:gravity="center"
+
+                android:text="Student Fitness Tracking Project"
+
+                android:textColor="@color/text_secondary"
+
+                android:textSize="12sp" />
+
+
+            <TextView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:layout_marginTop="3dp"
+
+                android:gravity="center"
+
+                android:text="Privacy Policy • Version 1.0"
+
+                android:textColor="@color/text_secondary"
+
+                android:textSize="11sp" />
+
+
+        </LinearLayout>
+
+
+    </ScrollView>
+
+
+</LinearLayout>

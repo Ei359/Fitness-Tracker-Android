@@ -1,0 +1,1528 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <!-- ===================================================== -->
+    <!-- APP -->
+    <!-- ===================================================== -->
+
+    <string name="app_name">FitLife Coach</string>
+
+
+    <!-- ===================================================== -->
+    <!-- COMMON -->
+    <!-- ===================================================== -->
+
+    <string name="logo_description">FitLife Coach Logo</string>
+
+    <string name="profile">Profile</string>
+
+    <string name="show_password">Show password</string>
+
+    <string name="hide_password">Hide password</string>
+
+
+
+
+
+    <string name="reset">RESET</string>
+
+
+    <!-- ===================================================== -->
+    <!-- SPLASH -->
+    <!-- ===================================================== -->
+
+    <string name="app_logo_title">
+        FitLife Coach
+    </string>
+
+    <string name="splash_tagline">
+        Train • Track • Transform
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- WELCOME -->
+    <!-- ===================================================== -->
+
+    <string name="welcome_title">
+        FitLife Coach
+    </string>
+
+    <string name="welcome_description">
+        Your Personal Fitness Journey
+    </string>
+
+    <string name="build_best_version">
+        Start Your Fitness Journey
+    </string>
+
+    <string name="fitness_description">
+        Track workouts, monitor progress, and achieve your fitness goals.
+    </string>
+
+    <string name="get_started">
+        Get Started
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- LOGIN -->
+    <!-- ===================================================== -->
+
+    <string name="welcome_back">
+        Welcome Back!
+    </string>
+
+    <string name="login_description">
+        Log in to continue your fitness journey
+    </string>
+
+    <string name="email">
+        Email Address
+    </string>
+
+    <string name="password">
+        Password
+    </string>
+
+    <string name="login">
+        LOG IN
+    </string>
+
+    <string name="forgot_password">
+        Forgot Password?
+    </string>
+
+    <string name="do_not_have_account">
+        Don\'t have an account?
+    </string>
+
+    <string name="create_account">
+        Create Account
+    </string>
+
+    <string name="logging_in">
+        LOGGING IN…
+    </string>
+
+    <string name="login_failed">
+        Unable to log in
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- REGISTER -->
+    <!-- ===================================================== -->
+
+    <string name="create_account_title">
+        Create Account
+    </string>
+
+    <string name="join_fitlife">
+        Join FitLife Coach today
+    </string>
+
+    <string name="full_name">
+        Full Name
+    </string>
+
+    <string name="email_address">
+        Email Address
+    </string>
+
+    <string name="confirm_password">
+        Confirm Password
+    </string>
+
+    <string name="create_account_button">
+        CREATE ACCOUNT
+    </string>
+
+    <string name="already_have_account">
+        Already have an account?
+    </string>
+
+    <string name="login_text">
+        Log in
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- VALIDATION -->
+    <!-- ===================================================== -->
+
+    <string name="enter_name">
+        Please enter your full name
+    </string>
+
+    <string name="enter_email">
+        Please enter your email address
+    </string>
+
+    <string name="invalid_email">
+        Please enter a valid email address
+    </string>
+
+    <string name="enter_password">
+        Please enter your password
+    </string>
+
+    <string name="enter_confirm_password">
+        Please confirm your password
+    </string>
+
+    <string name="password_too_short">
+        Password must be at least 6 characters
+    </string>
+
+    <string name="password_not_match">
+        Passwords do not match
+    </string>
+
+    <string name="account_not_found">
+        No account found with this email
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- REGISTRATION API -->
+    <!-- ===================================================== -->
+
+    <string name="creating_account">
+        CREATING ACCOUNT…
+    </string>
+
+    <string name="registration_failed">
+        Unable to create account
+    </string>
+
+    <string name="connection_error">
+        Cannot connect to the server. Please check your network connection.
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- FORGOT PASSWORD -->
+    <!-- ===================================================== -->
+
+    <string name="forgot_password_title">
+        Forgot Password?
+    </string>
+
+    <string name="forgot_password_description">
+        Enter your email address and we will help you reset your password.
+    </string>
+
+    <string name="reset_password">
+        RESET PASSWORD
+    </string>
+
+    <string name="reset_request_sent">
+        REQUEST SENT
+    </string>
+
+    <string name="back_to_login">
+        Back to Log In
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- HOME HEADER -->
+    <!-- ===================================================== -->
+
+    <string name="good_morning_user">
+        Good Morning, %1$s
+    </string>
+
+    <string name="good_afternoon_user">
+        Good Afternoon, %1$s
+    </string>
+
+    <string name="good_evening_user">
+        Good Evening, %1$s
+    </string>
+
+    <string name="good_night_user">
+        Good Night, %1$s
+    </string>
+
+    <string name="good_morning">
+        Good Morning
+    </string>
+
+    <string name="good_afternoon">
+        Good Afternoon
+    </string>
+
+    <string name="good_evening">
+        Good Evening
+    </string>
+
+    <string name="home_greeting">
+        %1$s, %2$s
+    </string>
+
+    <string name="workout_ready">
+        Ready for today\'s workout?
+    </string>
+
+    <string name="open_profile">
+        Open profile
+    </string>
+
+    <string name="notifications">
+        Notifications
+    </string>
+
+    <string name="no_notifications">
+        No new notifications
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- HOME -->
+    <!-- ===================================================== -->
+
+    <string name="default_fitness_level">
+        Beginner
+    </string>
+
+    <string name="default_streak">
+        7 Day Streak
+    </string>
+
+    <string name="today_progress">
+        Today\'s Progress
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- CALORIES -->
+    <!-- ===================================================== -->
+
+    <string name="calories">
+        Calories Burned
+    </string>
+
+    <string name="calories_value">
+        350 / 500 kcal
+    </string>
+
+    <string name="calories_burned">
+        Calories Burned
+    </string>
+
+    <string name="calories_burned_value">
+        350 / 500 kcal
+    </string>
+
+    <string name="tap_for_details">
+        Tap to view details
+    </string>
+
+    <string
+        name="calories_goal"
+        formatted="false">
+        70% of today\'s goal completed
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- WORKOUT -->
+    <!-- ===================================================== -->
+
+    <string name="workout_time">
+        30 min
+    </string>
+
+    <string name="workout">
+        Workout
+    </string>
+
+    <string name="today_workout">
+        TODAY\'S WORKOUT
+    </string>
+
+    <string name="full_body_training">
+        Full Body Training
+    </string>
+
+    <string name="workout_duration">
+        45 min
+    </string>
+
+    <string name="workout_calories">
+        400 kcal
+    </string>
+
+    <string name="start_workout">
+        START WORKOUT
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- WATER -->
+    <!-- ===================================================== -->
+
+    <string name="water_amount">
+        5 / 8
+    </string>
+
+    <string name="water">
+        Glasses of Water
+    </string>
+
+    <string name="add_water_description">
+        Add one glass of water
+    </string>
+
+    <string name="water_added">
+        1 glass of water added
+    </string>
+
+    <string name="water_goal_complete">
+        Water goal completed!
+    </string>
+
+    <string name="water_goal_completed">
+        Daily water goal completed
+    </string>
+
+    <string name="water_progress_value">
+        %1$d / 8
+    </string>
+
+    <string name="reset_water">
+        Reset Water
+    </string>
+
+    <string name="reset_water_message">
+        Reset today\'s water count to 0?
+    </string>
+
+    <string name="water_reset_success">
+        Water count reset
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- STEPS -->
+    <!-- ===================================================== -->
+
+
+
+    <string name="steps_value">
+        4,250 / 8,000 steps
+    </string>
+
+    <string name="view_steps_description">
+        View daily steps progress
+    </string>
+
+    <string name="steps_progress_value">
+        %1$d / %2$d steps
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- STREAK -->
+    <!-- ===================================================== -->
+
+    <string name="streak_title">
+        7 Day Streak
+    </string>
+
+    <string name="streak_message">
+        Great consistency. Keep your momentum going!
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- QUICK ACTIONS -->
+    <!-- ===================================================== -->
+
+    <string name="quick_actions">
+        Quick Actions
+    </string>
+
+
+
+    <string name="log_meal">
+        Log Meal
+    </string>
+
+
+
+    <string name="set_reminder">
+        Reminder
+    </string>
+
+    <string name="goal_subtitle">
+        Fitness target
+    </string>
+
+    <string name="meal_subtitle">
+        Track calories
+    </string>
+
+    <string name="weight_subtitle">
+        Update progress
+    </string>
+
+    <string name="reminder_subtitle">
+        Stay on schedule
+    </string>
+
+    <string name="fitness_target">
+        Fitness target
+    </string>
+
+    <string name="track_calories">
+        Track calories
+    </string>
+
+    <string name="update_progress">
+        Update progress
+    </string>
+
+    <string name="stay_on_schedule">
+        Stay on schedule
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- LOG MEAL PAGE -->
+    <!-- ===================================================== -->
+
+    <string name="log_meal_title">
+        Log Meal
+    </string>
+
+    <string name="log_meal_page_description">
+        Record your meals and keep track of your daily calorie intake.
+    </string>
+
+    <string name="meal">
+        Meal
+    </string>
+
+    <string name="meal_name">
+        Meal Name
+    </string>
+
+    <string name="meal_name_hint">
+        Example: Chicken Salad
+    </string>
+
+    <string name="meal_type">
+        Meal Type
+    </string>
+
+    <string name="calories_input_label">
+        Calories
+    </string>
+
+    <string name="meal_calories_hint">
+        Example: 350
+    </string>
+
+    <string name="save_meal">
+        Save Meal
+    </string>
+
+    <string name="recent_meal">
+        Recent Meal
+    </string>
+
+    <string name="no_meals_logged">
+        No meals logged yet
+    </string>
+
+    <string name="log_first_meal">
+        Your latest meal will appear here.
+    </string>
+
+    <string name="recent_meal_details">
+        %1$s • %2$d kcal
+    </string>
+
+    <string name="log_meal_description">
+        Enter the meal name and estimated calories.
+    </string>
+
+    <string name="enter_meal_name">
+        Please enter a meal name
+    </string>
+
+    <string name="enter_calories">
+        Please enter calories
+    </string>
+
+    <string name="invalid_calories">
+        Please enter a valid calorie amount
+    </string>
+
+    <string name="meal_saved">
+        Meal saved successfully
+    </string>
+
+    <string name="meal_saved_message">
+        %1$s saved • %2$d kcal
+    </string>
+
+    <string name="remove_meal">
+        Remove Meal
+    </string>
+
+    <string name="meal_removed">
+        Meal removed successfully
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- REMINDER PAGE -->
+    <!-- ===================================================== -->
+
+    <string name="reminder_title">
+        Reminder
+    </string>
+
+    <string name="reminder_page_description">
+        Create reminders for the activities you want to remember.
+    </string>
+
+    <string name="reminder_type">
+        Reminder Type
+    </string>
+
+    <string name="reminder_time">
+        Reminder Time
+    </string>
+
+    <string name="default_reminder_time">
+        8:00 AM
+    </string>
+
+    <string name="change_time">
+        Change Time
+    </string>
+
+    <string name="choose_reminder_time">
+        Choose Reminder Time
+    </string>
+
+    <string name="select_time_description">
+        Select the hour, minute, and AM or PM.
+    </string>
+
+    <string name="period">
+        AM / PM
+    </string>
+
+    <string name="am">
+        AM
+    </string>
+
+    <string name="pm">
+        PM
+    </string>
+
+    <string name="set_time">
+        Set Time
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- CUSTOM REMINDER TYPES -->
+    <!-- + BUTTON ONLY CHANGES THE DROPDOWN -->
+    <!-- ===================================================== -->
+
+    <string name="add_symbol">
+        +
+    </string>
+
+    <string name="add_custom_reminder_type">
+        Add Reminder Type
+    </string>
+
+    <string name="add_custom_type_description">
+        Enter a new reminder type to add to the dropdown.
+    </string>
+
+    <string name="custom_reminder_hint">
+        Example: Stretching Reminder
+    </string>
+
+    <string name="custom_type_help">
+        Tap + to add another reminder type to the dropdown.
+    </string>
+
+    <string name="enter_reminder_type">
+        Please enter a reminder type
+    </string>
+
+    <string name="reminder_type_too_long">
+        Reminder type must be 40 characters or less
+    </string>
+
+    <string name="reminder_type_exists">
+        This reminder type already exists
+    </string>
+
+    <string name="custom_type_added">
+        %1$s added to the dropdown
+    </string>
+
+    <string name="add">
+        Add
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- CREATE REMINDER -->
+    <!-- ===================================================== -->
+
+    <string name="add_reminder">
+        Add Reminder
+    </string>
+
+    <string name="choose_reminder_type">
+        Please choose a reminder type
+    </string>
+
+    <string name="reminder_saved_message">
+        Reminder added for %1$s
+    </string>
+
+    <string name="reminder_already_exists">
+        This reminder already exists at this time
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- SAVED REMINDERS -->
+    <!-- ===================================================== -->
+
+    <string name="saved_reminders">
+        Saved Reminders
+    </string>
+
+    <string name="saved_reminder">
+        Saved Reminder
+    </string>
+
+    <string name="no_saved_reminders">
+        No reminders added yet.
+    </string>
+
+    <string name="tap_to_edit_reminder">
+        Tap to edit
+    </string>
+
+    <string name="reminder_enabled">
+        Reminder enabled
+    </string>
+
+    <string name="reminder_disabled">
+        Reminder disabled
+    </string>
+
+    <string name="reminder_updated">
+        Reminder time updated to %1$s
+    </string>
+
+    <string name="remove_reminder">
+        Remove
+    </string>
+
+    <string name="reminder_removed">
+        Reminder removed successfully
+    </string>
+
+    <string name="reminder_information">
+        Saved reminders work independently. You can turn each one on or off, change its time, or remove it.
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- OLD REMINDER STRINGS -->
+    <!-- KEPT TO PREVENT ERRORS IN OLDER FILES -->
+    <!-- ===================================================== -->
+
+    <string name="add_new_reminder">
+        Add reminder
+    </string>
+
+    <string name="add_reminder_help">
+        Add a reminder using the selected type and time.
+    </string>
+
+    <string name="enable_reminder">
+        Enable Reminder
+    </string>
+
+    <string name="reminder_enable_description">
+        Enable this reminder
+    </string>
+
+    <string name="save_reminder">
+        Save Reminder
+    </string>
+
+    <string name="no_reminder_set">
+        No active reminder has been set
+    </string>
+
+    <string name="current_reminder">
+        Reminder set for %1$s
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- BOTTOM NAVIGATION -->
+    <!-- ===================================================== -->
+
+    <string name="home">
+        Home
+    </string>
+
+    <string name="activities">
+        Activities
+    </string>
+
+
+
+
+    <!-- ===================================================== -->
+    <!-- ACTIVITIES -->
+    <!-- ===================================================== -->
+
+    <string name="activities_description">
+        Choose an activity and start your workout
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- PROGRESS -->
+    <!-- ===================================================== -->
+
+
+
+    <string name="progress_title">
+        Progress
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- PROFILE -->
+    <!-- ===================================================== -->
+
+    <string name="back">
+        Back
+    </string>
+
+    <string name="my_profile">
+        My Profile
+    </string>
+
+    <string name="profile_description">
+        View your account and fitness information
+    </string>
+
+    <string name="account">
+        Account
+    </string>
+
+    <string name="fitness_level_label">
+        Fitness Level
+    </string>
+
+    <string name="streak_label">
+        Current Streak
+    </string>
+
+    <string name="log_out">
+        LOG OUT
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- HOME EXTRA -->
+    <!-- ===================================================== -->
+
+    <string name="today_tip">
+        Today\'s Tip
+    </string>
+
+    <string name="today_tip_message">
+        Stay hydrated and take a short rest between workout sets.
+    </string>
+
+    <string name="add_goal_short">
+        + Add Goal
+    </string>
+
+    <string name="weekly_goal_home">
+        Weekly Goal
+    </string>
+
+    <string name="weekly_goal_home_value">
+        3 / 5
+    </string>
+
+    <string name="weekly_goal_home_message" formatted="false">
+        60% of your weekly workout goal completed
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- PROGRESS PAGE -->
+    <!-- ===================================================== -->
+
+    <string name="weekly_goal">
+        Weekly Goal
+    </string>
+
+    <string name="weekly_goal_value">
+        3 of 5 workouts completed
+    </string>
+
+    <string name="weekly_percentage" formatted="false">
+        60%
+    </string>
+
+    <string name="this_week">
+        This Week
+    </string>
+
+    <string name="weekly_workouts_count">
+        3
+    </string>
+
+    <string name="workouts_label">
+        Workouts
+    </string>
+
+    <string name="weekly_calories_value">
+        1,250
+    </string>
+
+    <string name="kcal_label">
+        kcal
+    </string>
+
+    <string name="weekly_active_time">
+        95 min
+    </string>
+
+    <string name="active_time_label">
+        Active Time
+    </string>
+
+    <string name="steps_percentage" formatted="false">
+        53%
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- WEIGHT -->
+    <!-- ===================================================== -->
+
+    <string name="weight_title">
+        Weight
+    </string>
+
+    <string name="default_weight">
+        65.0 kg
+    </string>
+
+    <string name="weight_last_updated">
+        Last updated today
+    </string>
+
+    <string name="log_weight_button">
+        LOG WEIGHT
+    </string>
+
+    <string name="weight_hint">
+        Example: 65.0
+    </string>
+
+    <string name="log_weight_description">
+        Enter your current weight in kilograms.
+    </string>
+
+    <string name="weight_value">
+        %1$s kg
+    </string>
+
+
+
+
+    <!-- ===================================================== -->
+    <!-- GOALS -->
+    <!-- ===================================================== -->
+
+    <string name="goals_title">
+        Goals
+    </string>
+
+    <string name="default_goal_name">
+        Reach Target Weight
+    </string>
+
+    <string name="default_goal_target">
+        Target: 60 kg
+    </string>
+
+    <string name="default_goal_percentage" formatted="false">
+        65%
+    </string>
+
+    <string name="goal_name_hint">
+        Goal name
+    </string>
+
+
+
+    <string name="add_goal_description">
+        Enter your fitness goal and target.
+    </string>
+
+    <string name="goal_target_value">
+        Target: %1$s
+    </string>
+
+    <string name="goal_saved">
+        Goal saved
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- PROGRESS PAGE - FUNCTIONAL TRACKING -->
+    <!-- ===================================================== -->
+
+    <string name="daily_steps_description">
+        Track your daily walking progress.
+    </string>
+
+
+
+    <string name="steps_dialog_description">
+        Enter the number of steps you have completed today.
+    </string>
+
+    <string name="steps_hint">
+        Example: 4250
+    </string>
+
+
+
+    <string name="steps_saved">
+        Daily steps updated
+    </string>
+
+
+
+    <string name="steps_percentage_value">
+        %1$d%%
+    </string>
+
+    <string name="no_weight_logged">
+        Not logged
+    </string>
+
+    <string name="weight_prompt">
+        Log your current weight to track progress.
+    </string>
+
+
+
+    <string name="updated_at">
+        Updated %1$s
+    </string>
+
+    <string name="fitness_goal">
+        Fitness Goal
+    </string>
+
+    <string name="no_goal_set">
+        No goal set
+    </string>
+
+    <string name="no_goal_description">
+        Add a personal fitness goal and target.
+    </string>
+
+
+
+    <string name="remove_goal">
+        Remove
+    </string>
+
+
+
+    <string name="enter_goal_name">
+        Please enter a goal name
+    </string>
+
+
+
+    <string name="recent_update">
+        Recent Update
+    </string>
+
+    <string name="no_recent_update">
+        No recent updates
+    </string>
+
+    <string name="no_recent_update_description">
+        Changes to your steps, weight, or goal will appear here.
+    </string>
+
+    <!-- ===================================================== -->
+    <!-- RECENT ACTIVITY -->
+    <!-- ===================================================== -->
+
+    <string name="recent_activity">
+        Recent Activity
+    </string>
+
+    <string name="recent_activity_details">
+        45 min • 400 kcal
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- NOTIFICATIONS PAGE -->
+    <!-- ===================================================== -->
+
+    <string name="notifications_page_title">
+        Notifications
+    </string>
+
+    <string name="notifications_page_description">
+        View your active reminder and recent FitLife notifications.
+    </string>
+
+    <string name="active_reminder">
+        Active Reminder
+    </string>
+
+    <string name="no_active_reminder">
+        No active reminder
+    </string>
+
+    <string name="no_active_reminder_description">
+        You do not have an enabled reminder right now.
+    </string>
+
+    <string name="reminder_scheduled_for">
+        Scheduled for %1$s
+    </string>
+
+    <string name="manage_reminder">
+        Manage Reminder
+    </string>
+
+    <string name="recent_notification">
+        Recent Notification
+    </string>
+
+    <string name="no_recent_notification">
+        No recent notifications
+    </string>
+
+    <string name="no_recent_notification_description">
+        New FitLife notifications will appear here after they are sent.
+    </string>
+
+    <string name="notification_sent_at">
+        Sent %1$s
+    </string>
+
+    <string name="clear_notification">
+        Clear
+    </string>
+
+    <string name="home_meal_status">
+    %1$s • %2$d kcal
+</string>
+
+    <string name="home_reminder_status">
+    Next: %1$s
+</string>
+
+    <string name="remove_goal_confirmation">
+    Are you sure you want to remove this fitness goal?
+</string>
+
+    <string name="progress">Progress</string>
+    <string name="progress_description">Track your fitness journey and achievements</string>
+
+    <string name="daily_steps">Daily Steps</string>
+    <string name="update">Update</string>
+    <string name="update_steps">Update Steps</string>
+    <string name="update_steps_dialog_description">Enter the number of steps you completed today.</string>
+    <string name="enter_steps">Please enter your steps</string>
+    <string name="enter_steps_hint">Example: 4500</string>
+    <string name="invalid_steps">Please enter a valid step count</string>
+    <string name="steps_updated">Steps updated successfully</string>
+    <string name="steps_value_format">%1$d / %2$d steps</string>
+    <string name="steps_percent_format">%1$d%%</string>
+    <string name="steps_description_empty">Track your daily walking progress.</string>
+    <string name="steps_description_saved">Your daily step progress has been updated.</string>
+
+    <string name="weight">Weight</string>
+    <string name="log_weight">Log Weight</string>
+    <string name="log_weight_dialog_description">Enter your current body weight.</string>
+    <string name="enter_weight">Please enter your weight</string>
+    <string name="enter_weight_hint">Example: 65.5</string>
+    <string name="invalid_weight">Please enter a valid weight</string>
+    <string name="weight_saved">Weight saved successfully</string>
+    <string name="weight_not_logged">Not logged</string>
+    <string name="weight_not_logged_sub">Tap here to log your current weight.</string>
+    <string name="weight_value_format">%1$.1f kg</string>
+    <string name="last_updated_format">Last updated: %1$s</string>
+
+    <string name="goals">Goals</string>
+    <string name="add_goal">Add Goal</string>
+    <string name="goal_added">Goal added successfully</string>
+    <string name="goal_updated">Goal updated successfully</string>
+    <string name="goal_removed">Goal removed</string>
+    <string name="goal_title_hint">Goal title</string>
+    <string name="goal_target_hint">Goal target</string>
+    <string name="enter_goal_title">Please enter a goal title</string>
+    <string name="enter_goal_target">Please enter a goal target</string>
+    <string name="goal_target_format">Target: %1$s</string>
+    <string name="no_goals_yet">No goals added yet. Tap the + button to add your first goal.</string>
+    <string name="edit_goal">Edit Goal</string>
+
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="remove">Remove</string>
+
+    <!-- ================= WEIGHT HISTORY ================= -->
+
+    <string name="progress_weight_history_title">
+    Weight History
+</string>
+
+    <string name="progress_weight_history_description">
+    Compare each measurement with the one before it.
+</string>
+
+    <string name="progress_weight_history_empty">
+    Log your weight again to start comparing your measurements.
+</string>
+
+    <string name="weight_first_record">
+    First record
+</string>
+
+    <string name="weight_gained_format">
+    Gained %1$.1f kg
+</string>
+
+    <string name="weight_lost_format">
+    Lost %1$.1f kg
+</string>
+
+    <string name="weight_no_change">
+    No change
+</string>
+
+    <string name="weight_history_options">
+    Weight options
+</string>
+
+    <string name="edit_weight">
+    Edit Weight
+</string>
+
+    <string name="remove_weight">
+    Remove Weight
+</string>
+
+    <string name="remove_weight_confirmation">
+    Are you sure you want to remove this weight record?
+</string>
+
+    <string name="weight_updated_success">
+    Weight record updated
+</string>
+
+    <string name="weight_removed_success">
+    Weight record removed
+</string>
+
+    <string name="home_calories_value_format">%1$d / %2$d kcal</string>
+
+    <string name="home_calories_progress_format">
+    %1$d%% of today\'s goal completed
+</string>
+
+    <string name="home_workout_minutes_format">%1$d min</string>
+
+    <string name="home_water_value_format">%1$d / %2$d</string>
+
+    <string name="home_today_workout_meta_format">
+    %1$d min • %2$d kcal
+</string>
+
+    <string name="home_no_workout_yet">No workout yet</string>
+
+    <string name="home_start_workout">Start workout</string>
+
+    <string name="home_remove_workout">Remove today\'s workout</string>
+
+    <string name="home_remove_workout_message">
+    Remove today\'s workout minutes and burned calories?
+</string>
+
+    <string name="home_workout_removed">
+    Today\'s workout was removed.
+</string>
+
+    <string name="home_no_workout_to_remove">
+    No workout to remove.
+</string>
+
+    <string name="home_remove_water">Remove one glass</string>
+
+    <string name="home_water_removed">
+    One glass removed.
+</string>
+
+    <string name="home_no_water_to_remove">
+    Water is already at 0.
+</string>
+
+    <!-- ================= HOME CLEAN PROGRESS UI ================= -->
+
+    <string name="home_calorie_estimate_note">
+    Estimated from steps and workouts
+</string>
+
+    <string name="home_calories_source_format">
+    %1$,d steps • %2$d workout kcal
+</string>
+
+    <string name="home_workout_open">
+    Tap to view workout
+</string>
+
+    <string name="home_water_hint">
+    Use + or − to update
+</string>
+
+    <string name="home_clear">
+    Clear
+</string>
+    <string name="build_strength_with_controlled_resistance_exercises">Build strength with controlled resistance exercises.</string>
+    <string name="a_lighter_session_for_your_core_balance_and_mobility">A lighter session for your core, balance and mobility.</string>
+    <string name="estimated_burned">Estimated burned</string>
+    <string name="choose_a_workout_and_stay_active_today">Choose a workout and stay active today.</string>
+    <string name="recommended_workouts">Recommended Workouts</string>
+    <string name="full_body">Full Body Training</string>
+    <string name="today_s_activity">Today\'s Activity</string>
+    <string name="strength_training">Strength Training</string>
+    <string name="workout_tim">Workout time</string>
+    <string name="_0_min">0 min</string>
+    <string name="_0_kcal">0 kcal</string>
+    <string name="no_workout_completed_yet">No workout completed yet</string>
+    <string name="start_work">Start Workout</string>
+    <string name="start_workout__">Start Workout</string>
+    <string name="start_workout_">Start Workout</string>
+    <string name="start_workout_s">Start Workout</string>
+    <string name="train_multiple_muscle_groups_in_one_balanced_session">Train multiple muscle groups in one balanced session.</string>
+    <string name="workout_dialog_message">Duration: %1$d minutes\n\nDifficulty: %2$s\n\nEstimated calories: %3$d kcal\n\nComplete this workout and save it to today\'s activity?</string>
+
+    <string name="minutes_value">%1$d min</string>
+
+    <string name="activity_calories_value">%1$d kcal</string>
+
+
+    <string name="no_workout_completed">No workout completed yet</string>
+
+    <string name="latest_workout">Latest: %1$s</string>
+    <string name="manage_your_personal_and_fitness_information">Manage your personal and fitness information.</string>
+    <string name="u">U</string>
+    <string name="fitlife_user">FitLife User</string>
+    <string name="user_email_com">user@email.com</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="fitness_information">Fitness Information</string>
+    <string name="height">Height</string>
+    <string name="not_set">Not set</string>
+    <string name="weight_">Weight</string>
+    <string name="not_set_">Not set</string>
+    <string name="fitness_goal_">Fitness Goal</string>
+    <string name="n_set">Not set</string>
+    <string name="account_amp_preferences"><![CDATA[Account & Preferences]]></string>
+    <string name="reminders_amp_notifications"><![CDATA[Reminders & Notifications]]></string>
+    <string name="app_settings">App Settings</string>
+    <string name="log_out_">Log Out</string>
+    <string name="profile_">Profile</string>
+
+    <!-- ================= WORKOUT HISTORY ================= -->
+
+    <string name="workout_history_title">
+    Workout History
+</string>
+
+    <string name="workout_history_subtitle">
+    Review your completed activities
+</string>
+
+    <string name="no_workout_history">
+    No completed workouts yet.
+</string>
+
+    <string name="workout_history_login_required">
+    Please log in to view workout history.
+</string>
+
+    <string name="workout_history_load_error">
+    Unable to load workout history.
+</string>
+
+    <string name="workout_history_type_format">
+    %1$s • %2$s
+</string>
+
+    <string name="workout_history_details">
+    %1$d min • %2$d kcal
+</string>
+
+    <string name="workout_history_details_distance">
+    %1$d min • %2$d kcal • %3$.2f km
+</string>
+
+    <!-- ================= OUTDOOR ACTIVITY ================= -->
+
+    <string name="outdoor_activity_title">
+    Outdoor Activity
+</string>
+
+    <string name="outdoor_activity_subtitle">
+    Track your route, distance and active time
+</string>
+
+    <string name="outdoor_walking">
+    Walking
+</string>
+
+    <string name="outdoor_running">
+    Running
+</string>
+
+    <string name="outdoor_cycling">
+    Cycling
+</string>
+
+    <string name="outdoor_default_duration">
+    00:00:00
+</string>
+
+    <string name="outdoor_time">
+    Time
+</string>
+
+    <string name="outdoor_default_distance">
+    0.00 km
+</string>
+
+    <string name="outdoor_distance">
+    Distance
+</string>
+
+    <string name="outdoor_default_calories">
+    0 kcal
+</string>
+
+    <string name="outdoor_estimated">
+    Estimated
+</string>
+
+    <string name="outdoor_start_tracking">
+    Start Activity
+</string>
+
+    <string name="outdoor_stop_tracking">
+    Finish Activity
+</string>
+
+    <string name="outdoor_location_required">
+    Location permission is required for route tracking.
+</string>
+
+    <string name="outdoor_finish_first">
+    Finish the current activity first.
+</string>
+
+    <string name="outdoor_activity_saved">
+    %1$s saved successfully
+</string>
+
+    <string name="outdoor_distance_format">
+    %1$.2f km
+</string>
+
+
+    <!-- ================= ACTIVITIES OUTDOOR CARD ================= -->
+
+    <string name="activities_outdoor_description">
+    Track walking, running or cycling with GPS.
+</string>
+
+    <string name="activities_open_map_tracker">
+    Open Map Tracker
+</string>
+
+
+    <string name="workout_history_view_button">
+    View Workout History
+</string>
+
+    <!-- ================= ACTIVITIES WORKOUT CARDS ================= -->
+
+    <string name="activities_full_body_details">
+    30 min • Intermediate • Est. 210 kcal
+</string>
+
+    <string name="activities_cardio_title">
+    Cardio Burn
+</string>
+
+    <string name="activities_cardio_description">
+    A faster workout focused on endurance and conditioning.
+</string>
+
+    <string name="activities_cardio_details">
+    25 min • Intermediate • Est. 180 kcal
+</string>
+
+    <string name="activities_core_title">
+    Core &amp; Mobility
+</string>
+
+    <string name="activities_core_details">
+    20 min • Beginner • Est. 100 kcal
+</string>
+
+    <string name="activities_strength_details">
+    35 min • Intermediate • Est. 240 kcal
+</string>
+    <string name="filter_history">Filter history</string>
+    <string name="records">Records</string>
+    <string name="edit_profile_">Edit Profile</string>
+    <string name="_8k_day">8K / day</string>
+    <string name="today">Today</string>
+    <string name="steps_this_week">Steps this week</string>
+    <string name="weekly_goal_">Weekly Goal</string>
+    <string name="sep_21_sep_27">Sep 21 – Sep 27</string>
+    <string name="_0_56_000_steps">0 / 56,000 steps</string>
+    <string name="profile_reminders">Reminders</string>
+
+</resources>

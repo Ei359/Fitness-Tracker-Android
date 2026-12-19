@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+
+    android:layout_marginStart="16dp"
+    android:layout_marginTop="7dp"
+    android:layout_marginEnd="16dp"
+    android:layout_marginBottom="7dp"
+
+    app:cardBackgroundColor="@color/card_background"
+
+    app:cardCornerRadius="20dp"
+
+    app:cardElevation="0dp"
+
+    app:strokeColor="@color/divider"
+
+    app:strokeWidth="1dp">
+
+
+    <LinearLayout
+
+        android:layout_width="match_parent"
+
+        android:layout_height="wrap_content"
+
+        android:orientation="vertical">
+
+
+        <!-- IMAGE AREA -->
+
+        <FrameLayout
+
+            android:layout_width="match_parent"
+
+            android:layout_height="115dp"
+
+            android:background="@color/surface_soft">
+
+
+            <ImageView
+
+                android:id="@+id/workoutOptionImage"
+
+                android:layout_width="76dp"
+
+                android:layout_height="76dp"
+
+                android:layout_gravity="center"
+
+                android:contentDescription="Workout image"
+
+                android:scaleType="centerInside" />
+
+
+        </FrameLayout>
+
+
+        <!-- INFORMATION -->
+
+        <LinearLayout
+
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+
+            android:orientation="vertical"
+
+            android:padding="17dp">
+
+
+            <TextView
+
+                android:id="@+id/workoutOptionTitle"
+
+                android:layout_width="wrap_content"
+
+                android:layout_height="wrap_content"
+
+                android:text="Workout"
+
+                android:textColor="@color/text_primary"
+
+                android:textSize="18sp"
+
+                android:textStyle="bold" />
+
+
+            <TextView
+
+                android:id="@+id/workoutOptionDescription"
+
+                android:layout_width="match_parent"
+
+                android:layout_height="wrap_content"
+
+                android:layout_marginTop="5dp"
+
+                android:text="Workout description"
+
+                android:textColor="@color/text_secondary"
+
+                android:textSize="13sp" />
+
+
+            <TextView
+
+                android:id="@+id/workoutOptionDetails"
+
+                android:layout_width="match_parent"
+
+                android:layout_height="wrap_content"
+
+                android:layout_marginTop="12dp"
+
+                android:text="30 min • Intermediate"
+
+                android:textColor="@color/primary_dark"
+
+                android:textSize="12sp"
+
+                android:textStyle="bold" />
+
+
+            <com.google.android.material.button.MaterialButton
+
+                android:id="@+id/workoutOptionButton"
+
+                android:layout_width="match_parent"
+
+                android:layout_height="52dp"
+
+                android:layout_marginTop="15dp"
+
+                android:text="Start Workout"
+
+                android:textAllCaps="false"
+
+                android:textColor="@color/on_primary"
+
+                android:textSize="14sp"
+
+                android:textStyle="bold"
+
+                app:backgroundTint="@color/primary"
+
+                app:cornerRadius="14dp" />
+
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+
+</com.google.android.material.card.MaterialCardView>

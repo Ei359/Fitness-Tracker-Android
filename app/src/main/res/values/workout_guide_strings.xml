@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+
+    <!-- ===================================================== -->
+    <!-- GUIDE UI -->
+    <!-- ===================================================== -->
+
+    <string name="workout_guide_meta">
+        %1$d min • %2$s • %3$d kcal
+    </string>
+
+    <string name="workout_guide_step_badge">
+        Step %1$d
+    </string>
+
+    <string name="workout_guide_step_progress">
+        Step %1$d of %2$d
+    </string>
+
+    <string name="workout_guide_step_number">
+        STEP %1$d
+    </string>
+
+    <string name="next_step">
+        Next Step
+    </string>
+
+    <string name="complete_workout">
+        Complete Workout
+    </string>
+
+    <string name="workout_completed_message">
+        %1$s completed!
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- WORKOUT NAMES -->
+    <!-- ===================================================== -->
+
+    <string name="guide_full_body_name">
+        Full Body Training
+    </string>
+
+    <string name="guide_cardio_name">
+        Cardio Burn
+    </string>
+
+    <string name="guide_core_name">
+        Core &amp; Mobility
+    </string>
+
+    <string name="guide_strength_name">
+        Strength Training
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- DIFFICULTY -->
+    <!-- ===================================================== -->
+
+    <string name="guide_beginner">
+        Beginner
+    </string>
+
+    <string name="guide_intermediate">
+        Intermediate
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- EXERCISE NAMES -->
+    <!-- ===================================================== -->
+
+    <string name="exercise_warm_up">
+        Warm-up
+    </string>
+
+    <string name="exercise_cool_down">
+        Cool Down
+    </string>
+
+    <string name="exercise_jumping_jacks">
+        Jumping Jacks
+    </string>
+
+    <string name="exercise_high_knees">
+        High Knees
+    </string>
+
+    <string name="exercise_mountain_climbers">
+        Mountain Climbers
+    </string>
+
+    <string name="exercise_burpees">
+        Burpees
+    </string>
+
+    <string name="exercise_cat_cow">
+        Cat-Cow Stretch
+    </string>
+
+    <string name="exercise_dead_bug">
+        Dead Bug
+    </string>
+
+    <string name="exercise_bird_dog">
+        Bird Dog
+    </string>
+
+    <string name="exercise_bicycle_crunch">
+        Bicycle Crunch
+    </string>
+
+    <string name="exercise_forearm_plank">
+        Forearm Plank
+    </string>
+
+    <string name="exercise_mobility_cooldown">
+        Mobility Cool Down
+    </string>
+
+    <string name="exercise_bodyweight_squats">
+        Bodyweight Squats
+    </string>
+
+    <string name="exercise_squats">
+        Squats
+    </string>
+
+    <string name="exercise_pushups">
+        Push-Ups
+    </string>
+
+    <string name="exercise_glute_bridges">
+        Glute Bridges
+    </string>
+
+    <string name="exercise_reverse_lunges">
+        Reverse Lunges
+    </string>
+
+    <string name="exercise_pike_pushups">
+        Pike Push-Ups
+    </string>
+
+    <string name="exercise_plank">
+        Plank
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- DURATIONS -->
+    <!-- ===================================================== -->
+
+    <string name="exercise_60_seconds">
+        60 seconds
+    </string>
+
+    <string name="exercise_3_minutes">
+        3 minutes
+    </string>
+
+    <string name="exercise_4_minutes">
+        4 minutes
+    </string>
+
+    <string name="exercise_3_sets_45_seconds">
+        3 sets • 45 sec
+    </string>
+
+    <string name="exercise_3_sets_40_seconds">
+        3 sets • 40 sec
+    </string>
+
+    <string name="exercise_3_sets_30_seconds">
+        3 sets • 30 sec
+    </string>
+
+    <string name="exercise_3_sets_8_reps">
+        3 sets • 8 reps
+    </string>
+
+    <string name="exercise_3_sets_10_reps">
+        3 sets • 10 reps
+    </string>
+
+    <string name="exercise_3_sets_10_each_side">
+        3 sets • 10 each side
+    </string>
+
+    <string name="exercise_3_sets_12_each_side">
+        3 sets • 12 each side
+    </string>
+
+    <string name="exercise_4_sets_10_reps">
+        4 sets • 10 reps
+    </string>
+
+    <string name="exercise_4_sets_8_reps">
+        4 sets • 8 reps
+    </string>
+
+    <string name="exercise_4_sets_12_reps">
+        4 sets • 12 reps
+    </string>
+
+    <string name="exercise_3_sets_12_reps">
+        3 sets • 12 reps
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- INSTRUCTIONS -->
+    <!-- ===================================================== -->
+
+    <string name="cardio_warmup_instruction">
+        March in place, roll your shoulders, and gradually raise your heart rate.
+    </string>
+
+    <string name="jumping_jacks_instruction">
+        Keep your chest upright. Jump your feet apart while raising your arms overhead, then return to the starting position.
+    </string>
+
+    <string name="high_knees_instruction">
+        Run in place and drive each knee toward hip height. Keep your core tight.
+    </string>
+
+    <string name="mountain_climbers_instruction">
+        Start in a high plank. Bring one knee toward your chest, switch legs, and maintain a steady rhythm.
+    </string>
+
+    <string name="burpees_instruction">
+        Squat down, place your hands on the floor, step or jump to plank, return, and stand tall.
+    </string>
+
+    <string name="cardio_cooldown_instruction">
+        Walk slowly and perform gentle leg and shoulder stretches while your breathing returns to normal.
+    </string>
+
+    <string name="cat_cow_instruction">
+        Move slowly between rounding and extending your spine while breathing steadily.
+    </string>
+
+    <string name="dead_bug_instruction">
+        Lie on your back. Lower the opposite arm and leg while keeping your lower back gently pressed down.
+    </string>
+
+    <string name="bird_dog_instruction">
+        From hands and knees, extend the opposite arm and leg. Keep your hips level.
+    </string>
+
+    <string name="bicycle_crunch_instruction">
+        Rotate your upper body toward the opposite knee without pulling on your neck.
+    </string>
+
+    <string name="forearm_plank_instruction">
+        Keep your body in a straight line and gently brace your abdominal muscles.
+    </string>
+
+    <string name="mobility_cooldown_instruction">
+        Finish with slow hip, back, and shoulder mobility movements.
+    </string>
+
+    <string name="strength_warmup_instruction">
+        Perform bodyweight squats, arm circles, hip rotations, and light marching.
+    </string>
+
+    <string name="squat_instruction">
+        Sit your hips back, keep your knees aligned with your toes, then stand tall with control.
+    </string>
+
+    <string name="pushup_instruction">
+        Lower your chest with control while keeping your body straight, then push back up.
+    </string>
+
+    <string name="glute_bridge_instruction">
+        Drive through your heels and squeeze your glutes at the top without overextending your lower back.
+    </string>
+
+    <string name="reverse_lunge_instruction">
+        Step backward and lower both knees with control. Push through your front foot to return.
+    </string>
+
+    <string name="pike_pushup_instruction">
+        Keep your hips high and lower your head between your hands to emphasize your shoulders.
+    </string>
+
+    <string name="strength_cooldown_instruction">
+        Slow your breathing and gently stretch your legs, chest, shoulders, and hips.
+    </string>
+
+    <string name="full_body_warmup_instruction">
+        March in place, perform arm circles, and gently mobilize your hips and ankles.
+    </string>
+
+    <string name="plank_instruction">
+        Brace your core and keep your body in a straight line without letting your hips drop.
+    </string>
+
+    <string name="full_body_cooldown_instruction">
+        Walk slowly and stretch your major muscle groups with relaxed breathing.
+    </string>
+
+
+</resources>

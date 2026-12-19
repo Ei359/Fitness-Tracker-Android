@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    android:id="@+id/registerScrollView"
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    android:background="@color/background"
+
+    android:fillViewport="true"
+
+    android:clipToPadding="false"
+
+    android:overScrollMode="never"
+
+    android:scrollbars="none">
+
+
+    <LinearLayout
+
+        android:id="@+id/registerContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:orientation="vertical"
+
+        android:gravity="center"
+
+        android:paddingStart="20dp"
+        android:paddingTop="24dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="24dp">
+
+
+        <!-- ================================================= -->
+        <!-- LOGO -->
+        <!-- ================================================= -->
+
+        <ImageView
+
+            android:layout_width="88dp"
+            android:layout_height="88dp"
+
+            android:src="@drawable/logo_fitlife"
+
+            android:scaleType="centerInside"
+
+            android:contentDescription="@string/logo_description" />
+
+
+        <!-- ================================================= -->
+        <!-- TITLE -->
+        <!-- ================================================= -->
+
+        <TextView
+
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="10dp"
+
+            android:text="@string/create_account_title"
+
+            android:textColor="@color/text_primary"
+
+            android:textSize="30sp"
+
+            android:textStyle="bold"
+
+            android:gravity="center" />
+
+
+        <!-- ================================================= -->
+        <!-- SUBTITLE -->
+        <!-- ================================================= -->
+
+        <TextView
+
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="6dp"
+
+            android:text="@string/join_fitlife"
+
+            android:textColor="@color/text_secondary"
+
+            android:textSize="14sp"
+
+            android:gravity="center" />
+
+
+        <!-- ================================================= -->
+        <!-- FORM -->
+        <!-- ================================================= -->
+
+        <LinearLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="28dp"
+
+            android:orientation="vertical">
+
+
+            <!-- ================================================= -->
+            <!-- FULL NAME -->
+            <!-- ================================================= -->
+
+            <EditText
+
+                android:id="@+id/nameInput"
+
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+
+                android:hint="@string/full_name"
+
+                android:inputType="textPersonName"
+
+                android:autofillHints="name"
+
+                android:singleLine="true"
+
+                android:maxLines="1"
+
+                android:imeOptions="actionNext"
+
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+
+                android:textColor="@color/text_primary"
+
+                android:textColorHint="@color/text_secondary"
+
+                android:textSize="16sp"
+
+                android:background="@drawable/edittext_focus_background"
+
+                android:backgroundTint="@null" />
+
+
+            <!-- ================================================= -->
+            <!-- EMAIL -->
+            <!-- ================================================= -->
+
+            <EditText
+
+                android:id="@+id/emailInput"
+
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+
+                android:layout_marginTop="14dp"
+
+                android:hint="@string/email_address"
+
+                android:inputType="textEmailAddress"
+
+                android:autofillHints="emailAddress"
+
+                android:singleLine="true"
+
+                android:maxLines="1"
+
+                android:imeOptions="actionNext"
+
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+
+                android:textColor="@color/text_primary"
+
+                android:textColorHint="@color/text_secondary"
+
+                android:textSize="16sp"
+
+                android:background="@drawable/edittext_focus_background"
+
+                android:backgroundTint="@null" />
+
+
+            <!-- ================================================= -->
+            <!-- PASSWORD -->
+            <!-- ================================================= -->
+
+            <FrameLayout
+
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+
+                android:layout_marginTop="14dp">
+
+
+                <EditText
+
+                    android:id="@+id/passwordInput"
+
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+
+                    android:hint="@string/password"
+
+                    android:inputType="textPassword"
+
+                    android:autofillHints="password"
+
+                    android:singleLine="true"
+
+                    android:maxLines="1"
+
+                    android:imeOptions="actionNext"
+
+                    android:paddingStart="18dp"
+                    android:paddingEnd="58dp"
+
+                    android:textColor="@color/text_primary"
+
+                    android:textColorHint="@color/text_secondary"
+
+                    android:textSize="16sp"
+
+                    android:background="@drawable/edittext_focus_background"
+
+                    android:backgroundTint="@null" />
+
+
+                <ImageButton
+
+                    android:id="@+id/passwordToggle"
+
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+
+                    android:layout_gravity="end|center_vertical"
+
+                    android:layout_marginEnd="5dp"
+
+                    android:background="@android:color/transparent"
+
+                    android:src="@drawable/ic_visibility"
+
+                    android:contentDescription="@string/show_password"
+
+                    android:importantForAccessibility="no"
+
+                    android:padding="12dp"
+
+                    app:tint="@color/text_secondary" />
+
+
+            </FrameLayout>
+
+
+            <!-- ================================================= -->
+            <!-- CONFIRM PASSWORD -->
+            <!-- ================================================= -->
+
+            <FrameLayout
+
+                android:layout_width="match_parent"
+                android:layout_height="58dp"
+
+                android:layout_marginTop="14dp">
+
+
+                <EditText
+
+                    android:id="@+id/confirmPasswordInput"
+
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+
+                    android:hint="@string/confirm_password"
+
+                    android:inputType="textPassword"
+
+                    android:autofillHints="password"
+
+                    android:singleLine="true"
+
+                    android:maxLines="1"
+
+                    android:imeOptions="actionDone"
+
+                    android:paddingStart="18dp"
+                    android:paddingEnd="58dp"
+
+                    android:textColor="@color/text_primary"
+
+                    android:textColorHint="@color/text_secondary"
+
+                    android:textSize="16sp"
+
+                    android:background="@drawable/edittext_focus_background"
+
+                    android:backgroundTint="@null" />
+
+
+                <ImageButton
+
+                    android:id="@+id/confirmPasswordToggle"
+
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+
+                    android:layout_gravity="end|center_vertical"
+
+                    android:layout_marginEnd="5dp"
+
+                    android:background="@android:color/transparent"
+
+                    android:src="@drawable/ic_visibility"
+
+                    android:contentDescription="@string/show_password"
+
+                    android:importantForAccessibility="no"
+
+                    android:padding="12dp"
+
+                    app:tint="@color/text_secondary" />
+
+
+            </FrameLayout>
+
+
+            <!-- ================================================= -->
+            <!-- CREATE ACCOUNT BUTTON -->
+            <!-- ================================================= -->
+
+            <androidx.appcompat.widget.AppCompatButton
+
+                android:id="@+id/createAccountButton"
+
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+
+                android:layout_marginTop="28dp"
+
+                android:text="@string/create_account_button"
+
+                android:textAllCaps="true"
+
+                android:textColor="@color/on_primary"
+
+                android:textSize="15sp"
+
+                android:textStyle="bold"
+
+                android:background="@drawable/button_gradient_selector"
+
+                android:backgroundTint="@null"
+
+                android:elevation="5dp" />
+
+
+        </LinearLayout>
+
+
+        <!-- ================================================= -->
+        <!-- LOGIN LINK -->
+        <!-- ================================================= -->
+
+        <LinearLayout
+
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="28dp"
+
+            android:orientation="horizontal"
+
+            android:gravity="center">
+
+
+            <TextView
+
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+
+                android:gravity="center"
+
+                android:text="@string/already_have_account"
+
+                android:textColor="@color/text_secondary"
+
+                android:textSize="15sp" />
+
+
+            <TextView
+
+                android:id="@+id/loginText"
+
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+
+                android:gravity="center"
+
+                android:paddingStart="7dp"
+                android:paddingEnd="7dp"
+
+                android:text="@string/login_text"
+
+                android:textColor="@color/link_selector"
+
+                android:textSize="15sp"
+
+                android:textStyle="bold"
+
+                android:clickable="true"
+
+                android:focusable="true" />
+
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+
+</ScrollView>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <!-- ================================================= -->
+    <!-- BRAND -->
+    <!-- ================================================= -->
+
+    <color name="primary">#818CF8</color>
+
+    <color name="primary_dark">#A5B4FC</color>
+
+    <color name="primary_light">#6366F1</color>
+
+    <color name="accent">#FBBF24</color>
+
+    <color name="on_primary">#FFFFFF</color>
+
+
+    <!-- ================================================= -->
+    <!-- DARK BACKGROUND -->
+    <!-- ================================================= -->
+
+    <!-- Whole page -->
+    <color name="background">#070D19</color>
+
+
+    <!-- Normal cards -->
+    <color name="card_background">#1A263A</color>
+
+
+    <!-- Stronger surface -->
+    <color name="surface_elevated">#22324B</color>
+
+
+    <!-- Highlighted surface -->
+    <color name="surface_soft">#293A57</color>
+
+
+    <!-- ================================================= -->
+    <!-- TEXT -->
+    <!-- ================================================= -->
+
+    <color name="text_primary">#F8FAFC</color>
+
+    <color name="text_secondary">#94A3B8</color>
+
+    <color name="text_secondary_dark">#CBD5E1</color>
+
+
+    <!-- ================================================= -->
+    <!-- FITNESS -->
+    <!-- ================================================= -->
+
+    <color name="fire_color">#FB923C</color>
+
+    <color name="water_color">#38BDF8</color>
+
+    <color name="streak_color">#FBBF24</color>
+
+    <color name="workout_color">#A5B4FC</color>
+
+
+    <!-- ================================================= -->
+    <!-- BORDERS -->
+    <!-- ================================================= -->
+
+    <color name="divider">#42526B</color>
+
+    <color name="progress_background">#42526B</color>
+
+
+    <!-- ================================================= -->
+    <!-- SPECIAL SURFACES -->
+    <!-- ================================================= -->
+
+    <color name="streak_badge_background">#232A52</color>
+
+    <color name="streak_badge_border">#6366F1</color>
+
+
+    <!-- ================================================= -->
+    <!-- LEGACY WHITE / BLACK -->
+    <!-- ================================================= -->
+
+    <color name="white">#1A263A</color>
+
+    <color name="black">#FFFFFF</color>
+
+
+    <!-- ================================================= -->
+    <!-- SPLASH -->
+    <!-- ================================================= -->
+
+    <color name="splash_dark">#020617</color>
+
+    <color name="splash_mid">#111827</color>
+
+    <color name="splash_purple">#312E81</color>
+
+
+    <!-- ================================================= -->
+    <!-- WARNING -->
+    <!-- ================================================= -->
+
+    <color name="warning_background">#3A2418</color>
+
+    <color name="warning_border">#7C4425</color>
+
+    <color name="warning_text">#FDBA74</color>
+
+
+    <!-- ================================================= -->
+    <!-- MAP -->
+    <!-- ================================================= -->
+
+    <color name="map_attribution_background">#E61A263A</color>
+
+    <color name="map_attribution_text">#F8FAFC</color>
+
+
+    <!-- ================================================= -->
+    <!-- LINKS -->
+    <!-- ================================================= -->
+
+    <color name="link_color">#A5B4FC</color>
+
+</resources>

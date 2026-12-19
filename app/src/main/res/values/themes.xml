@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <style
+        name="Base.Theme.FitLifeCoach"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+
+        <item name="colorPrimary">
+            @color/primary
+        </item>
+
+
+        <item name="colorPrimaryContainer">
+            @color/primary
+        </item>
+
+
+        <item name="android:colorAccent">
+            @color/primary
+        </item>
+
+
+        <item name="android:windowBackground">
+            @color/background
+        </item>
+
+
+        <item name="android:statusBarColor">
+            @color/background
+        </item>
+
+
+        <item name="android:navigationBarColor">
+            @color/card_background
+        </item>
+
+
+        <item name="android:windowActionModeOverlay">
+            true
+        </item>
+
+
+    </style>
+
+
+    <style
+        name="Theme.FitLifeCoach"
+        parent="Base.Theme.FitLifeCoach" />
+
+
+</resources>

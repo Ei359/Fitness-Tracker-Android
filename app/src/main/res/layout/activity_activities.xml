@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+
+    android:id="@+id/activitiesRoot"
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    android:background="@color/background">
+
+
+    <!-- ================================================= -->
+    <!-- MAIN PAGE CONTENT -->
+    <!-- ================================================= -->
+
+    <LinearLayout
+
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+
+        android:layout_marginBottom="64dp"
+
+        android:orientation="vertical">
+
+
+        <!-- ================================================= -->
+        <!-- TOP HEADER -->
+        <!-- ================================================= -->
+
+        <LinearLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="68dp"
+
+            android:background="@color/card_background"
+
+            android:gravity="center_vertical"
+
+            android:orientation="horizontal"
+
+            android:paddingStart="18dp"
+            android:paddingEnd="12dp">
+
+
+            <!-- PAGE TITLE -->
+
+            <TextView
+
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+
+                android:layout_weight="1"
+
+                android:text="@string/activities"
+
+                android:textColor="@color/text_primary"
+
+                android:textSize="23sp"
+
+                android:textStyle="bold" />
+
+
+            <!-- HISTORY -->
+
+            <com.google.android.material.button.MaterialButton
+
+                android:id="@+id/activitiesHistoryButton"
+
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+
+                android:minWidth="0dp"
+
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+
+                android:text="@string/history_title"
+
+                android:textAllCaps="false"
+
+                android:textColor="@color/primary_dark"
+
+                android:textSize="12sp"
+
+                android:textStyle="bold"
+
+                app:backgroundTint="@color/card_background"
+
+                app:cornerRadius="14dp"
+
+                app:strokeColor="@color/divider"
+
+                app:strokeWidth="1dp" />
+
+
+        </LinearLayout>
+
+
+        <!-- ================================================= -->
+        <!-- TODAY'S ACTIVITY -->
+        <!-- ================================================= -->
+
+        <com.google.android.material.card.MaterialCardView
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="14dp"
+            android:layout_marginEnd="16dp"
+
+            app:cardBackgroundColor="@color/primary"
+
+            app:cardCornerRadius="22dp"
+
+            app:cardElevation="3dp">
+
+
+            <LinearLayout
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:orientation="vertical"
+
+                android:padding="18dp">
+
+
+                <!-- TITLE -->
+
+                <TextView
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+
+                    android:text="@string/today_s_activity"
+
+                    android:textColor="@color/on_primary"
+
+                    android:textSize="17sp"
+
+                    android:textStyle="bold" />
+
+
+                <!-- ================================================= -->
+                <!-- TODAY STATS -->
+                <!-- ================================================= -->
+
+                <LinearLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="15dp"
+
+                    android:gravity="center_vertical"
+
+                    android:orientation="horizontal">
+
+
+                    <!-- WORKOUT TIME -->
+
+                    <LinearLayout
+
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+
+                        android:layout_weight="1"
+
+                        android:orientation="vertical">
+
+
+                        <TextView
+
+                            android:id="@+id/todayWorkoutMinutesText"
+
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+
+                            android:text="0 min"
+
+                            android:textColor="@color/on_primary"
+
+                            android:textSize="24sp"
+
+                            android:textStyle="bold" />
+
+
+                        <TextView
+
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+
+                            android:layout_marginTop="3dp"
+
+                            android:text="Workout time"
+
+                            android:textColor="#D9FFFFFF"
+
+                            android:textSize="12sp" />
+
+
+                    </LinearLayout>
+
+
+                    <!-- DIVIDER -->
+
+                    <View
+
+                        android:layout_width="1dp"
+                        android:layout_height="45dp"
+
+                        android:layout_marginStart="12dp"
+                        android:layout_marginEnd="12dp"
+
+                        android:background="#40FFFFFF" />
+
+
+                    <!-- CALORIES -->
+
+                    <LinearLayout
+
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+
+                        android:layout_weight="1"
+
+                        android:gravity="end"
+
+                        android:orientation="vertical">
+
+
+                        <TextView
+
+                            android:id="@+id/todayCaloriesText"
+
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+
+                            android:text="0 kcal"
+
+                            android:textColor="@color/on_primary"
+
+                            android:textSize="24sp"
+
+                            android:textStyle="bold" />
+
+
+                        <TextView
+
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+
+                            android:layout_marginTop="3dp"
+
+                            android:text="Estimated burned"
+
+                            android:textColor="#D9FFFFFF"
+
+                            android:textSize="12sp" />
+
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+
+                <!-- ================================================= -->
+                <!-- LATEST WORKOUT -->
+                <!-- ================================================= -->
+
+                <TextView
+
+                    android:id="@+id/lastWorkoutText"
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+
+                    android:layout_marginTop="15dp"
+
+                    android:background="#20FFFFFF"
+
+                    android:paddingStart="13dp"
+                    android:paddingTop="10dp"
+                    android:paddingEnd="13dp"
+                    android:paddingBottom="10dp"
+
+                    android:text="No workout completed yet"
+
+                    android:textColor="@color/on_primary"
+
+                    android:textSize="12sp" />
+
+
+            </LinearLayout>
+
+
+        </com.google.android.material.card.MaterialCardView>
+
+
+
+        <!-- ================================================= -->
+        <!-- MANUAL WEIGHTLIFTING -->
+        <!-- ================================================= -->
+
+        <TextView
+
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:layout_marginStart="18dp"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="6dp"
+
+            android:text="Manual Strength Logging"
+
+            android:textColor="@color/text_primary"
+
+            android:textSize="19sp"
+
+            android:textStyle="bold" />
+
+
+        <com.google.android.material.card.MaterialCardView
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+
+            app:cardBackgroundColor="@color/card_background"
+
+            app:cardCornerRadius="18dp"
+
+            app:cardElevation="1dp"
+
+            app:strokeColor="@color/divider"
+
+            app:strokeWidth="1dp">
+
+
+            <LinearLayout
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:gravity="center_vertical"
+
+                android:orientation="horizontal"
+
+                android:padding="14dp">
+
+
+                <LinearLayout
+
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+
+                    android:layout_weight="1"
+
+                    android:orientation="vertical">
+
+
+                    <TextView
+
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+
+                        android:text="Weightlifting"
+
+                        android:textColor="@color/text_primary"
+
+                        android:textSize="17sp"
+
+                        android:textStyle="bold" />
+
+
+                    <TextView
+
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginTop="3dp"
+
+                        android:alpha="0.70"
+
+                        android:text="Log exercise, weight, sets, reps and duration."
+
+                        android:textColor="@color/text_primary"
+
+                        android:textSize="12sp" />
+
+
+                    <TextView
+
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginTop="5dp"
+
+                        android:text="Manual • Strength"
+
+                        android:textColor="@color/primary_dark"
+
+                        android:textSize="12sp"
+
+                        android:textStyle="bold" />
+
+
+                </LinearLayout>
+
+
+                <com.google.android.material.button.MaterialButton
+
+                    android:id="@+id/weightliftingButton"
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="48dp"
+
+                    android:layout_marginStart="10dp"
+
+                    android:minWidth="0dp"
+
+                    android:paddingStart="18dp"
+                    android:paddingEnd="18dp"
+
+                    android:text="Log"
+
+                    android:textAllCaps="false"
+
+                    android:textStyle="bold"
+
+                    app:backgroundTint="@color/primary"
+
+                    app:cornerRadius="14dp" />
+
+
+            </LinearLayout>
+
+
+        </com.google.android.material.card.MaterialCardView>
+
+
+        <!-- ================================================= -->
+        <!-- RECOMMENDED WORKOUTS -->
+        <!-- ================================================= -->
+
+        <TextView
+
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:layout_marginStart="18dp"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="6dp"
+
+            android:text="@string/recommended_workouts"
+
+            android:textColor="@color/text_primary"
+
+            android:textSize="19sp"
+
+            android:textStyle="bold" />
+
+
+        <!-- ================================================= -->
+        <!-- WORKOUT LIST -->
+        <!-- ================================================= -->
+
+        <androidx.recyclerview.widget.RecyclerView
+
+            android:id="@+id/workoutRecyclerView"
+
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+
+            android:layout_weight="1"
+
+            android:clipToPadding="false"
+
+            android:paddingTop="4dp"
+
+            android:paddingBottom="76dp"
+
+            android:scrollbars="vertical"
+
+            tools:listitem="@layout/item_workout_option" />
+
+
+    </LinearLayout>
+
+
+    <!-- ================================================= -->
+    <!-- FIXED BOTTOM NAVIGATION -->
+    <!-- ================================================= -->
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+
+        android:id="@+id/bottomNavigation"
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:layout_gravity="bottom"
+
+        android:minHeight="72dp"
+
+        android:background="@color/card_background"
+
+        android:elevation="12dp"
+
+        android:paddingTop="2dp"
+        android:paddingBottom="2dp"
+
+        app:itemBackground="@android:color/transparent"
+
+        app:itemIconSize="22dp"
+
+        app:itemIconTint="@color/bottom_nav_item_color"
+
+        app:itemTextColor="@color/bottom_nav_item_color"
+
+        app:itemRippleColor="@android:color/transparent"
+
+        app:labelVisibilityMode="labeled"
+
+        app:menu="@menu/bottom_nav_menu" />
+
+    <!-- ================================================= -->
+    <!-- QUICK START FAB -->
+    <!-- ================================================= -->
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+
+        android:id="@+id/quickStartFab"
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        android:layout_gravity="bottom|end"
+
+        android:layout_marginEnd="18dp"
+
+        android:layout_marginBottom="76dp"
+
+        android:contentDescription="Quick start workout"
+
+        android:src="@drawable/ic_play"
+
+        android:tooltipText="Quick Start"
+
+        app:backgroundTint="@color/primary"
+
+        app:borderWidth="0dp"
+
+        app:elevation="8dp"
+
+        app:fabCustomSize="48dp"
+
+        app:maxImageSize="19dp"
+
+        app:rippleColor="@color/primary_light"
+
+        app:tint="@color/on_primary" />
+
+
+</FrameLayout>

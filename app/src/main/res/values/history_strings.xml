@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <!-- ===================================================== -->
+    <!-- HISTORY PAGE -->
+    <!-- ===================================================== -->
+
+    <string name="history_title">
+        History
+    </string>
+
+    <string name="history_subtitle">
+        Workouts, weight and daily steps in one place
+    </string>
+
+    <string name="history_back">
+        Back
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- HISTORY TABS -->
+    <!-- ===================================================== -->
+
+    <string name="history_tab_all">
+        All
+    </string>
+
+    <string name="history_tab_workouts">
+        Workouts
+    </string>
+
+    <string name="history_tab_weight">
+        Weight
+    </string>
+
+    <string name="history_tab_steps">
+        Steps
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- HISTORY CATEGORIES -->
+    <!-- ===================================================== -->
+
+    <string name="history_category_workout">
+        WORKOUT
+    </string>
+
+    <string name="history_category_weight">
+        WEIGHT
+    </string>
+
+    <string name="history_category_steps">
+        STEPS
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- WEIGHT / STEP HISTORY -->
+    <!-- ===================================================== -->
+
+    <string name="history_weight_title">
+        Weight Log
+    </string>
+
+    <string name="history_steps_title">
+        Daily Steps
+    </string>
+
+    <string name="history_weight_value">
+        %1$.1f kg
+    </string>
+
+    <string name="history_steps_value">
+        %1$s steps
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- WORKOUT HISTORY DETAILS -->
+    <!-- ===================================================== -->
+
+    <string name="history_workout_details">
+        %1$d min • %2$d kcal
+    </string>
+
+    <string name="history_workout_details_distance">
+        %1$d min • %2$d kcal • %3$.2f km
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- EMPTY STATES -->
+    <!-- ===================================================== -->
+
+    <string name="history_empty_all">
+        No history yet.
+    </string>
+
+    <string name="history_empty_workouts">
+        No completed workouts yet.
+    </string>
+
+    <string name="history_empty_weight">
+        No weight history yet.
+    </string>
+
+    <string name="history_empty_steps">
+        No step history yet.
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- HISTORY ERRORS -->
+    <!-- ===================================================== -->
+
+    <string name="history_login_required">
+        Please log in to view your history.
+    </string>
+
+    <string name="history_load_error">
+        Unable to load history.
+    </string>
+
+    <string name="history_connection_error">
+        Cannot connect to the server.
+    </string>
+
+
+    <!-- ===================================================== -->
+    <!-- PROGRESS -> ALL HISTORY -->
+    <!-- ===================================================== -->
+
+    <string name="progress_all_history_title">
+        All History
+    </string>
+
+    <string name="progress_all_history_description">
+        View workouts, weight and step records.
+    </string>
+
+    <string name="progress_all_history_button">
+        View All History
+    </string>
+
+</resources>

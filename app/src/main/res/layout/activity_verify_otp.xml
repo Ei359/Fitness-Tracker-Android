@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    android:background="@color/background"
+
+    android:fillViewport="true"
+
+    android:scrollbars="none">
+
+
+    <LinearLayout
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:gravity="center_horizontal"
+
+        android:orientation="vertical"
+
+        android:paddingStart="32dp"
+        android:paddingTop="60dp"
+        android:paddingEnd="32dp"
+        android:paddingBottom="40dp">
+
+
+        <ImageView
+
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+
+            android:contentDescription="@string/logo_description"
+
+            android:src="@drawable/logo_fitlife"
+
+            tools:ignore="ImageContrastCheck" />
+
+
+        <TextView
+
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="24dp"
+
+            android:text="Verify Code"
+
+            android:textColor="@color/text_primary"
+
+            android:textSize="28sp"
+
+            android:textStyle="bold" />
+
+
+        <TextView
+
+            android:id="@+id/otpDescriptionText"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="10dp"
+
+            android:gravity="center"
+
+            android:text="Enter the 6-digit verification code."
+
+            android:textColor="@color/text_secondary"
+
+            android:textSize="14sp" />
+
+
+        <TextView
+
+            android:id="@+id/debugOtpText"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="16dp"
+
+            android:gravity="center"
+
+            android:textColor="@color/primary_dark"
+
+            android:textSize="15sp"
+
+            android:textStyle="bold"
+
+            android:visibility="gone"
+
+            tools:text="Testing OTP: 123456" />
+
+
+        <EditText
+
+            android:id="@+id/otpInput"
+
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+
+            android:layout_marginTop="24dp"
+
+            android:background="@drawable/edittext_focus_background"
+
+            android:gravity="center"
+
+            android:hint="6-digit code"
+
+            android:inputType="number"
+
+            android:maxLength="6"
+
+            android:maxLines="1"
+
+            android:textColor="@color/text_primary"
+
+            android:textColorHint="@color/text_secondary"
+
+            android:textSize="20sp"
+
+            tools:ignore="VisualLintTextFieldSize" />
+
+
+        <androidx.appcompat.widget.AppCompatButton
+
+            android:id="@+id/verifyOtpButton"
+
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+
+            android:layout_marginTop="24dp"
+
+            android:background="@drawable/button_gradient_selector"
+
+            android:backgroundTint="@null"
+
+            android:text="Verify Code"
+
+            android:textColor="@color/on_primary"
+
+            android:textStyle="bold"
+
+            tools:ignore="VisualLintButtonSize" />
+
+
+        <TextView
+
+            android:id="@+id/backFromOtpText"
+
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+
+            android:layout_marginTop="18dp"
+
+            android:clickable="true"
+
+            android:focusable="true"
+
+            android:gravity="center"
+
+            android:minWidth="48dp"
+
+            android:text="Back"
+
+            android:textColor="@color/link_selector"
+            android:textStyle="bold" />
+
+
+    </LinearLayout>
+
+
+</ScrollView>

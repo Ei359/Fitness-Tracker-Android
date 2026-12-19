@@ -1,0 +1,635 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+
+    android:id="@+id/profileRoot"
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    android:background="@color/background"
+
+    android:orientation="vertical">
+
+
+    <!-- ================================================= -->
+    <!-- SCROLLABLE CONTENT -->
+    <!-- ================================================= -->
+
+    <ScrollView
+
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+
+        android:layout_weight="1"
+
+        android:clipToPadding="false"
+
+        android:fillViewport="true"
+
+        android:overScrollMode="never"
+
+        android:scrollbars="none">
+
+
+        <LinearLayout
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:orientation="vertical"
+
+            android:paddingStart="20dp"
+            android:paddingTop="20dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="32dp">
+
+
+            <!-- ================================================= -->
+            <!-- PAGE HEADER -->
+            <!-- ================================================= -->
+
+            <TextView
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                android:text="@string/profile_"
+
+                android:textColor="@color/text_primary"
+
+                android:textSize="28sp"
+
+                android:textStyle="bold" />
+
+
+            <TextView
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                android:layout_marginTop="4dp"
+
+                android:text="@string/manage_your_personal_and_fitness_information"
+
+                android:textColor="@color/text_secondary"
+
+                android:textSize="14sp" />
+
+
+            <!-- ================================================= -->
+            <!-- USER PROFILE CARD -->
+            <!-- ================================================= -->
+
+            <com.google.android.material.card.MaterialCardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:layout_marginTop="22dp"
+
+                app:cardBackgroundColor="@color/primary"
+
+                app:cardCornerRadius="22dp"
+
+                app:cardElevation="3dp">
+
+
+                <LinearLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+
+                    android:gravity="center"
+
+                    android:orientation="vertical"
+
+                    android:padding="24dp">
+
+
+                    <!-- AVATAR -->
+
+                    <TextView
+
+                        android:layout_width="72dp"
+                        android:layout_height="72dp"
+
+                        android:background="@drawable/profile_avatar_background"
+
+                        android:gravity="center"
+
+                        android:text="@string/u"
+
+                        android:textColor="@color/primary"
+
+                        android:textSize="28sp"
+
+                        android:textStyle="bold" />
+
+
+                    <!-- NAME -->
+
+                    <TextView
+
+                        android:id="@+id/profileNameText"
+
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginTop="14dp"
+
+                        android:ellipsize="end"
+
+                        android:maxLines="1"
+
+                        android:text="@string/fitlife_user"
+
+                        android:textColor="@color/on_primary"
+
+                        android:textSize="22sp"
+
+                        android:textStyle="bold" />
+
+
+                    <!-- EMAIL -->
+
+                    <TextView
+
+                        android:id="@+id/profileEmailText"
+
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+
+                        android:layout_marginTop="4dp"
+
+                        android:ellipsize="end"
+
+                        android:maxLines="1"
+
+                        android:text="@string/user_email_com"
+
+                        android:textColor="#D9FFFFFF"
+
+                        android:textSize="14sp" />
+
+
+                    <!-- EDIT PROFILE -->
+
+                    <com.google.android.material.button.MaterialButton
+
+                        android:id="@+id/editProfileButton"
+
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+
+                        android:layout_marginTop="18dp"
+
+                        android:text="@string/edit_profile_"
+
+                        android:textAllCaps="false"
+
+                        android:textColor="@color/primary"
+
+                        android:textStyle="bold"
+
+                        app:backgroundTint="@color/card_background"
+
+                        app:cornerRadius="14dp"
+
+                        app:strokeColor="@color/divider"
+
+                        app:strokeWidth="1dp" />
+
+
+                </LinearLayout>
+
+
+            </com.google.android.material.card.MaterialCardView>
+
+
+            <!-- ================================================= -->
+            <!-- FITNESS INFORMATION TITLE -->
+            <!-- ================================================= -->
+
+            <TextView
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                android:layout_marginTop="28dp"
+
+                android:text="@string/fitness_information"
+
+                android:textColor="@color/text_primary"
+
+                android:textSize="19sp"
+
+                android:textStyle="bold" />
+
+
+            <!-- ================================================= -->
+            <!-- FITNESS INFORMATION CARD -->
+            <!-- ================================================= -->
+
+            <com.google.android.material.card.MaterialCardView
+
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                android:layout_marginTop="14dp"
+
+                app:cardBackgroundColor="@color/card_background"
+
+                app:cardCornerRadius="20dp"
+
+                app:cardElevation="3dp"
+
+                app:strokeColor="@color/divider"
+
+                app:strokeWidth="1dp">
+
+
+                <LinearLayout
+
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+
+                    android:orientation="vertical"
+
+                    android:padding="18dp">
+
+
+                    <!-- HEIGHT -->
+
+                    <LinearLayout
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:gravity="center_vertical"
+
+                        android:orientation="horizontal">
+
+
+                        <TextView
+
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+
+                            android:layout_weight="1"
+
+                            android:text="@string/height"
+
+                            android:textColor="@color/text_secondary"
+
+                            android:textSize="14sp" />
+
+
+                        <TextView
+
+                            android:id="@+id/profileHeightText"
+
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+
+                            android:text="@string/not_set"
+
+                            android:textColor="@color/text_primary"
+
+                            android:textSize="15sp"
+
+                            android:textStyle="bold" />
+
+
+                    </LinearLayout>
+
+
+                    <!-- DIVIDER -->
+
+                    <View
+
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+
+                        android:layout_marginTop="14dp"
+                        android:layout_marginBottom="14dp"
+
+                        android:background="@color/divider" />
+
+
+                    <!-- WEIGHT -->
+
+                    <LinearLayout
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:gravity="center_vertical"
+
+                        android:orientation="horizontal">
+
+
+                        <TextView
+
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+
+                            android:layout_weight="1"
+
+                            android:text="@string/weight_"
+
+                            android:textColor="@color/text_secondary"
+
+                            android:textSize="14sp" />
+
+
+                        <TextView
+
+                            android:id="@+id/profileWeightText"
+
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+
+                            android:text="@string/not_set_"
+
+                            android:textColor="@color/text_primary"
+
+                            android:textSize="15sp"
+
+                            android:textStyle="bold" />
+
+
+                    </LinearLayout>
+
+
+                    <!-- DIVIDER -->
+
+                    <View
+
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+
+                        android:layout_marginTop="14dp"
+                        android:layout_marginBottom="14dp"
+
+                        android:background="@color/divider" />
+
+
+                    <!-- FITNESS GOAL -->
+
+                    <LinearLayout
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+
+                        android:gravity="center_vertical"
+
+                        android:orientation="horizontal">
+
+
+                        <TextView
+
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+
+                            android:layout_weight="1"
+
+                            android:text="@string/fitness_goal_"
+
+                            android:textColor="@color/text_secondary"
+
+                            android:textSize="14sp" />
+
+
+                        <TextView
+
+                            android:id="@+id/profileGoalText"
+
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+
+                            android:maxWidth="180dp"
+
+                            android:ellipsize="end"
+
+                            android:maxLines="1"
+
+                            android:text="@string/n_set"
+
+                            android:textColor="@color/text_primary"
+
+                            android:textSize="15sp"
+
+                            android:textStyle="bold" />
+
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+
+            </com.google.android.material.card.MaterialCardView>
+
+
+            <!-- ================================================= -->
+            <!-- ACCOUNT & PREFERENCES -->
+            <!-- ================================================= -->
+
+            <TextView
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                android:layout_marginTop="28dp"
+
+                android:text="@string/account_amp_preferences"
+
+                android:textColor="@color/text_primary"
+
+                android:textSize="19sp"
+
+                android:textStyle="bold" />
+
+
+            <!-- ================================================= -->
+            <!-- REMINDERS -->
+            <!-- ================================================= -->
+
+            <com.google.android.material.button.MaterialButton
+
+                android:id="@+id/reminderButton"
+
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+
+                android:layout_marginTop="14dp"
+
+                android:gravity="start|center_vertical"
+
+                android:text="@string/profile_reminders"
+
+                android:textAllCaps="false"
+
+                android:textColor="@color/text_primary"
+
+                android:textSize="15sp"
+
+                app:backgroundTint="@color/card_background"
+
+                app:cornerRadius="16dp"
+
+                app:strokeColor="@color/divider"
+
+                app:strokeWidth="1dp"
+
+                tools:ignore="VisualLintButtonSize" />
+
+
+            <!-- ================================================= -->
+            <!-- NOTIFICATIONS -->
+            <!-- ================================================= -->
+
+            <com.google.android.material.button.MaterialButton
+
+                android:id="@+id/notificationsButton"
+
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+
+                android:layout_marginTop="10dp"
+
+                android:gravity="start|center_vertical"
+
+                android:text="@string/notifications"
+
+                android:textAllCaps="false"
+
+                android:textColor="@color/text_primary"
+
+                android:textSize="15sp"
+
+                app:backgroundTint="@color/card_background"
+
+                app:cornerRadius="16dp"
+
+                app:strokeColor="@color/divider"
+
+                app:strokeWidth="1dp"
+
+                tools:ignore="VisualLintButtonSize" />
+
+
+            <!-- ================================================= -->
+            <!-- APP SETTINGS -->
+            <!-- ================================================= -->
+
+            <com.google.android.material.button.MaterialButton
+
+                android:id="@+id/settingsButton"
+
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+
+                android:layout_marginTop="10dp"
+
+                android:gravity="start|center_vertical"
+
+                android:text="@string/app_settings"
+
+                android:textAllCaps="false"
+
+                android:textColor="@color/text_primary"
+
+                android:textSize="15sp"
+
+                app:backgroundTint="@color/card_background"
+
+                app:cornerRadius="16dp"
+
+                app:strokeColor="@color/divider"
+
+                app:strokeWidth="1dp"
+
+                tools:ignore="VisualLintButtonSize" />
+
+
+            <!-- ================================================= -->
+            <!-- LOG OUT -->
+            <!-- ================================================= -->
+
+            <com.google.android.material.button.MaterialButton
+
+                android:id="@+id/logoutButton"
+
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+
+                android:layout_marginTop="24dp"
+
+                android:text="@string/log_out_"
+
+                android:textAllCaps="false"
+
+                android:textColor="@color/fire_color"
+
+                android:textStyle="bold"
+
+                app:backgroundTint="@color/card_background"
+
+                app:cornerRadius="16dp"
+
+                app:strokeColor="@color/divider"
+
+                app:strokeWidth="1dp"
+
+                tools:ignore="VisualLintButtonSize" />
+
+
+        </LinearLayout>
+
+
+    </ScrollView>
+
+
+    <!-- ================================================= -->
+    <!-- BOTTOM NAVIGATION -->
+    <!-- ================================================= -->
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+
+        android:id="@+id/bottomNavigation"
+
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:minHeight="72dp"
+
+        android:background="@color/card_background"
+
+        android:elevation="12dp"
+
+        android:paddingTop="2dp"
+        android:paddingBottom="2dp"
+
+        app:itemBackground="@android:color/transparent"
+
+        app:itemIconSize="22dp"
+
+        app:itemIconTint="@color/bottom_nav_item_color"
+
+        app:itemRippleColor="@android:color/transparent"
+
+        app:itemTextColor="@color/bottom_nav_item_color"
+
+        app:labelVisibilityMode="labeled"
+
+        app:menu="@menu/bottom_nav_menu"
+
+        tools:ignore="VisualLintBottomNav" />
+
+
+</LinearLayout>

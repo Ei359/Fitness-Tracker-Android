@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+
+    android:orientation="vertical"
+
+    android:padding="22dp"
+
+    android:background="@drawable/dialog_card_background">
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:text="@string/fitness_goal"
+
+        android:textColor="@color/text_primary"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        tools:ignore="VisualLintSystemUi" />
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:layout_marginTop="5dp"
+
+        android:text="@string/add_goal_description"
+
+        android:textColor="@color/text_secondary_dark"
+        android:textSize="13sp" />
+
+
+    <EditText
+        android:id="@+id/goalNameInput"
+
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+
+        android:layout_marginTop="18dp"
+
+        android:autofillHints=""
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+
+        android:hint="@string/goal_name_hint"
+
+        android:inputType="textCapSentences"
+
+        android:textColor="@color/text_primary"
+        android:textColorHint="@color/text_secondary"
+
+        android:background="@drawable/progress_input_background"
+        tools:ignore="VisualLintTextFieldSize" />
+
+
+    <EditText
+        android:id="@+id/goalTargetInput"
+
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+
+        android:layout_marginTop="10dp"
+
+        android:autofillHints=""
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+
+        android:hint="@string/goal_target_hint"
+
+        android:inputType="textCapSentences"
+
+        android:textColor="@color/text_primary"
+        android:textColorHint="@color/text_secondary"
+
+        android:background="@drawable/progress_input_background"
+        tools:ignore="VisualLintTextFieldSize" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+
+        android:layout_marginTop="18dp"
+
+        android:orientation="horizontal"
+        android:gravity="end|center_vertical">
+
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/cancelGoalButton"
+
+            android:layout_width="100dp"
+            android:layout_height="48dp"
+
+            android:text="@string/cancel"
+
+            android:textAllCaps="false"
+            android:textColor="@color/text_secondary_dark"
+
+            android:background="@android:color/transparent"
+            android:backgroundTint="@null" />
+
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/saveGoalButton"
+
+            android:layout_width="100dp"
+            android:layout_height="48dp"
+
+            android:layout_marginStart="6dp"
+
+            android:text="@string/save"
+
+            android:textAllCaps="false"
+
+            android:textColor="@color/on_primary"
+
+            android:background="@drawable/button_gradient_selector"
+            android:backgroundTint="@null" />
+
+
+    </LinearLayout>
+
+
+</LinearLayout>

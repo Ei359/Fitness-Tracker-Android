@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <string-array name="meal_types">
+        <item>Breakfast</item>
+        <item>Lunch</item>
+        <item>Dinner</item>
+        <item>Snack</item>
+    </string-array>
+
+
+    <string-array name="reminder_types">
+        <item>Workout Reminder</item>
+        <item>Water Reminder</item>
+        <item>Meal Reminder</item>
+    </string-array>
+
+</resources>

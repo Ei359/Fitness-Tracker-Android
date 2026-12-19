@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<manifest
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- ===================================================== -->
+    <!-- PERMISSIONS -->
+    <!-- ===================================================== -->
+
+    <!-- Required for Retrofit / PHP / MySQL API -->
+    <uses-permission
+        android:name="android.permission.INTERNET" />
+
+    <!-- Required for reminder notifications on Android 13+ -->
+    <uses-permission
+        android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- Required for Outdoor GPS tracking -->
+    <uses-permission
+        android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <uses-permission
+        android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION" />
+
+    <!-- ===================================================== -->
+    <!-- APPLICATION -->
+    <!-- ===================================================== -->
+
+    <application
+        android:icon="@drawable/logo_fitlife"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FitLifeCoach"
+        android:usesCleartextTraffic="true">
+
+
+        <!-- ================================================= -->
+        <!-- SPLASH / LAUNCHER -->
+        <!-- ================================================= -->
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+
+            <intent-filter>
+
+                <action
+                    android:name="android.intent.action.MAIN" />
+
+                <category
+                    android:name="android.intent.category.LAUNCHER" />
+
+            </intent-filter>
+
+        </activity>
+
+
+        <!-- ================================================= -->
+        <!-- WELCOME -->
+        <!-- ================================================= -->
+
+        <activity
+            android:name=".WelcomeActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+
+        <!-- ================================================= -->
+        <!-- LOGIN -->
+        <!-- ================================================= -->
+
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+
+        <!-- ================================================= -->
+        <!-- REGISTER -->
+        <!-- ================================================= -->
+
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustNothing|stateHidden" />
+
+
+        <!-- ================================================= -->
+        <!-- FORGOT PASSWORD -->
+        <!-- ================================================= -->
+
+        <activity
+            android:name=".ForgotPasswordActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+
+        <!-- ================================================= -->
+        <!-- HOME -->
+        <!-- ================================================= -->
+
+        <activity
+            android:name=".HomeActivity"
+            android:exported="false" />
+
+
+        <!-- ================================================= -->
+        <!-- ACTIVITIES -->
+        <!-- ================================================= -->
+
+        <activity
+            android:name=".ActivitiesActivity"
+            android:exported="false" />
+
+
+        <!-- ================================================= -->
+        <!-- OUTDOOR ACTIVITY -->
+        <!-- ================================================= -->
+
+        <activity
+            android:name=".OutdoorActivity"
+            android:exported="false" />
+
+
+        <!-- ================================================= -->
+        <!-- PROGRESS -->
+        <!-- ================================================= -->
+
+        <activity
+            android:name=".ProgressActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".WeightliftingActivity"
+            android:exported="false" />
+
+        <!-- ================================================= -->
+        <!-- ALL HISTORY -->
+        <!--
+             This replaces the old WorkoutHistoryActivity.
+             It contains:
+             All | Workouts | Weight | Steps
+        -->
+        <!-- ================================================= -->
+
+        <activity
+            android:name=".HistoryActivity"
+            android:exported="false" />
+
+
+        <!-- ================================================= -->
+        <!-- PROFILE -->
+        <!-- ================================================= -->
+
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false" />
+
+
+        <!-- ================================================= -->
+        <!-- SETTINGS -->
+        <!-- ================================================= -->
+
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false" />
+
+
+        <activity
+            android:name=".PrivacyPolicyActivity"
+            android:exported="false" />
+
+
+        <activity
+            android:name=".AboutActivity"
+            android:exported="false" />
+        <!-- ================================================= -->
+        <!-- NOTIFICATIONS -->
+        <!-- ================================================= -->
+
+        <activity
+            android:name=".NotificationActivity"
+            android:exported="false" />
+
+
+        <!-- ================================================= -->
+        <!-- REMINDER -->
+        <!-- ================================================= -->
+
+        <activity
+            android:name=".ReminderActivity"
+            android:exported="false" />
+
+
+        <!-- ================================================= -->
+        <!-- LOG MEAL -->
+        <!-- ================================================= -->
+
+        <activity
+            android:name=".LogMealActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".WorkoutGuideActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ChangePasswordActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".VerifyOtpActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ResetPasswordActivity"
+            android:exported="false" />
+
+        <!-- ================================================= -->
+        <!-- NOTIFICATION RECEIVER -->
+        <!-- ================================================= -->
+
+        <receiver
+            android:name=".NotificationReceiver"
+            android:exported="false" />
+
+
+    </application>
+
+</manifest>

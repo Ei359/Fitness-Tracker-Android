@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+
+    xmlns:android="http://schemas.android.com/apk/res/android"
+
+    android:layout_width="match_parent"
+
+    android:layout_height="match_parent"
+
+    android:orientation="vertical"
+
+    android:gravity="center"
+
+    android:padding="32dp"
+
+    android:background="@color/background">
+
+
+    <ImageView
+
+        android:layout_width="150dp"
+
+        android:layout_height="150dp"
+
+        android:src="@drawable/logo_fitlife"
+
+        android:contentDescription="@string/logo_description"/>
+
+
+    <TextView
+
+        android:layout_width="wrap_content"
+
+        android:layout_height="wrap_content"
+
+        android:text="@string/build_best_version"
+
+        android:textSize="30sp"
+
+        android:textStyle="bold"
+
+        android:textColor="@color/text_primary"
+
+        android:gravity="center"
+
+        android:layout_marginTop="35dp"/>
+
+
+    <TextView
+
+        android:layout_width="wrap_content"
+
+        android:layout_height="wrap_content"
+
+        android:text="@string/fitness_description"
+
+        android:textColor="@color/text_secondary"
+
+        android:textSize="16sp"
+
+        android:gravity="center"
+
+        android:layout_marginTop="15dp"/>
+
+
+    <androidx.appcompat.widget.AppCompatButton
+
+        android:id="@+id/startButton"
+
+        android:layout_width="280dp"
+
+        android:layout_height="55dp"
+
+        android:text="@string/get_started"
+
+        android:textColor="@color/on_primary"
+
+        android:background="@drawable/button_gradient_selector"
+
+        android:backgroundTint="@null"
+
+        android:padding="0dp"
+
+        android:layout_marginTop="45dp"/>
+
+
+</LinearLayout>
