@@ -26,3 +26,12 @@ secrets.properties
 # Operating system
 .DS_Store
 Thumbs.db
+
+# PHP backend private configuration
+**/db.local.php
+**/.env
+**/.env.*
+**/vendor/
+
+# Kotlin generated files
+.kotlin/
